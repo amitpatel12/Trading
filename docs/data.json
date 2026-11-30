@@ -1,47 +1,47 @@
 {
-  "date": "Friday, 27 November 2026",
-  "updated": "17:23 IST",
+  "date": "Monday, 30 November 2026",
+  "updated": "18:40 IST",
   "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25607.2,
-      "chg": -1.07
+      "value": 26150.55,
+      "chg": 2.12
     },
     {
       "name": "Sensex",
-      "value": 83339.26,
-      "chg": -1.17
+      "value": 85021.02,
+      "chg": 2.02
     },
     {
       "name": "India VIX",
-      "value": 16.55,
-      "chg": -1.75
+      "value": 16.16,
+      "chg": -2.39
     },
     {
       "name": "S&P 500",
-      "value": 7182.78,
-      "chg": -0.25
+      "value": 7297.49,
+      "chg": 1.6
     },
     {
       "name": "Nasdaq",
-      "value": 23585.8,
-      "chg": -0.62
+      "value": 24129.5,
+      "chg": 2.31
     },
     {
       "name": "Nikkei",
-      "value": 58711.11,
-      "chg": 2.11
+      "value": 60070.75,
+      "chg": 2.32
     },
     {
       "name": "Crude (WTI)",
-      "value": 85.26,
-      "chg": 1.89
+      "value": 83.77,
+      "chg": 0.83
     },
     {
       "name": "USD/INR",
-      "value": 92.98,
-      "chg": 0.8
+      "value": 92.32,
+      "chg": -0.14
     }
   ],
   "warnings": [
@@ -49,167 +49,165 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Highlights, Sensex Today: Sensex Closes 990 Points Lower Amid Mixed Global Cues - NDTV",
-    "Stock Market Today Highlights: Sensex ends over 350 points; Nifty tops 25,850 despite tariff concerns - The Times of India",
-    "Sensex Soars Close to 400 Pts, Nifty Nears 26,600: 3 Reasons Why the Stock Market Is Up Today - Kotak Neo",
-    "Sensex, Nifty Trade Lower as IT Drags; Metals Outperform - HDFC Sky"
+    "Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance - NDTV",
+    "Stock Market Today: Gift Nifty, FII Inflows To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On November 30 - NDTV Profit",
+    "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky",
+    "Stock Market Today: Sensex Jumps 1,682 Points, Nifty Surges Above 26,150; Banking, IT Stocks Lead Rally - APAC Media"
   ],
   "buys": [
     {
-      "symbol": "BEL",
-      "price": 411.45001220703125,
-      "atr": 8.310142805179979,
-      "chg": 1.7181735987716218,
-      "rsi": 64.85076588905737,
-      "vol_ratio": 1.4549842980560377,
+      "symbol": "INFY",
+      "price": 1184.4000244140625,
+      "atr": 36.60654290907099,
+      "chg": 2.875008614794128,
+      "rsi": 60.63628067450664,
+      "vol_ratio": 1.865932792858552,
       "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 65: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 1.7% yesterday",
+        "RSI 61: strong but not overheated",
+        "Volume 1.9x average on a green day",
+        "Up 2.9% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 411.45,
-      "stop": 403.14,
-      "target": 423.92,
-      "qty": 81,
-      "invest": 33327,
-      "max_loss": 673,
-      "profit": 1010,
+      "entry": 1184.4,
+      "stop": 1147.79,
+      "target": 1239.31,
+      "qty": 27,
+      "invest": 31979,
+      "max_loss": 988,
+      "profit": 1483,
       "side": "BUY",
       "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 65: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 1.7% yesterday",
+        "RSI 61: strong but not overheated",
+        "Volume 1.9x average on a green day",
+        "Up 2.9% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Bharat Electronics (BEL) Share Price Today (NSE), Market News - TechGraph",
-        "Defence shares extend decline for 2nd session; BEL, MTAR drag index as HAL bucks trend; check gainers and... - Moneycontrol.com",
-        "Does Bharat Electronics (NSE:BEL) Deserve A Spot On Your Watchlist? - Simply Wall St"
+        "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK",
+        "INFY Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest"
       ],
       "news_flag": false
     },
     {
-      "symbol": "ONGC",
-      "price": 224.30999755859375,
-      "atr": 3.6717968063983717,
-      "chg": 0.6415975612227509,
-      "rsi": 52.89720411281062,
-      "vol_ratio": 0.6253206890163705,
-      "buy": 5,
+      "symbol": "BHARTIARTL",
+      "price": 2146.300048828125,
+      "atr": 46.97293655676043,
+      "chg": 3.791293108313254,
+      "rsi": 62.911660725796075,
+      "vol_ratio": 1.2863171186718232,
+      "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 53: strong but not overheated",
-        "Up 0.6% yesterday",
+        "RSI 63: strong but not overheated",
+        "Volume 1.3x average on a green day",
+        "Up 3.8% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 224.31,
-      "stop": 220.64,
-      "target": 229.82,
-      "qty": 148,
-      "invest": 33198,
-      "max_loss": 543,
-      "profit": 815,
+      "entry": 2146.3,
+      "stop": 2099.33,
+      "target": 2216.76,
+      "qty": 15,
+      "invest": 32195,
+      "max_loss": 705,
+      "profit": 1057,
       "side": "BUY",
-      "score": 5,
+      "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 53: strong but not overheated",
-        "Up 0.6% yesterday",
+        "RSI 63: strong but not overheated",
+        "Volume 1.3x average on a green day",
+        "Up 3.8% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Oil and Natural Gas (NSEI:ONGC) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "ONGC Share Price, Oil India Fall Up to 2% - Univest",
-        "Oil and Natural Gas (ONGC) Share Price Today (NSE), Market News - TechGraph"
+        "Bharti Airtel Ltd. Share Price Today - Bharti Airtel Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+        "Bharti Airtel Stock Price Forecast. Should You Buy BHARTIARTL.NS? - StockInvest.us",
+        "Bharti Airtel (BHARTIARTL) Share Price Today (NSE), Market News - TechGraph"
       ],
       "news_flag": false
     },
     {
-      "symbol": "SBILIFE",
-      "price": 1856.0,
-      "atr": 42.16323432372695,
-      "chg": 0.7436330027016824,
-      "rsi": 65.51938385044369,
-      "vol_ratio": 0.8468970077698793,
-      "buy": 5,
+      "symbol": "JSWSTEEL",
+      "price": 1332.4000244140625,
+      "atr": 29.435807984056876,
+      "chg": 0.8477197741532772,
+      "rsi": 57.431789890875955,
+      "vol_ratio": 3.3190910904254785,
+      "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 66: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 57: strong but not overheated",
+        "Volume 3.3x average on a green day",
+        "Up 0.8% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1856.0,
-      "stop": 1813.84,
-      "target": 1919.24,
-      "qty": 17,
-      "invest": 31552,
-      "max_loss": 717,
-      "profit": 1075,
+      "entry": 1332.4,
+      "stop": 1302.96,
+      "target": 1376.55,
+      "qty": 25,
+      "invest": 33310,
+      "max_loss": 736,
+      "profit": 1104,
       "side": "BUY",
-      "score": 5,
+      "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 66: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 57: strong but not overheated",
+        "Volume 3.3x average on a green day",
+        "Up 0.8% yesterday",
         "Closed near the day's high"
       ],
-      "headlines": [
-        "SBI Life Insurance Share Price - Live NSE: SBILIFE Stock Price & Chart - Upstox",
-        "SBILIFE Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
-        "SBI Life Insurance Company Ltd. Share Price, Stock Price - NSE/BSE Live - NDTV Profit"
-      ],
+      "headlines": [],
       "news_flag": false
     }
   ],
   "sells": [
     {
       "symbol": "ADANIENT",
-      "price": 2640.39990234375,
-      "atr": 75.13219144834473,
-      "chg": -0.7368457765507541,
-      "rsi": 44.88670731723151,
-      "vol_ratio": 1.2293604349844378,
+      "price": 2639.10009765625,
+      "atr": 75.89962586572265,
+      "chg": -0.04922756914004234,
+      "rsi": 44.77486636004665,
+      "vol_ratio": 2.9331212266232516,
       "buy": 0,
-      "sell": 6,
+      "sell": 5,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
         "RSI 45: weak momentum",
-        "Volume 1.2x average on a red day",
-        "Down 0.7% yesterday",
+        "Volume 2.9x average on a red day",
         "Closed near the day's low"
       ],
-      "entry": 2640.4,
-      "stop": 2715.53,
-      "target": 2527.7,
+      "entry": 2639.1,
+      "stop": 2715.0,
+      "target": 2525.25,
       "qty": 12,
-      "invest": 31685,
-      "max_loss": 902,
-      "profit": 1352,
+      "invest": 31669,
+      "max_loss": 911,
+      "profit": 1366,
       "side": "SELL",
-      "score": 6,
+      "score": 5,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
         "RSI 45: weak momentum",
-        "Volume 1.2x average on a red day",
-        "Down 0.7% yesterday",
+        "Volume 2.9x average on a red day",
         "Closed near the day's low"
       ],
       "headlines": [
-        "Adani Enterprises Limited (ADANIENT.NS) stock price, news, quote and history - Yahoo Finance Singapore",
         "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView",
-        "Adani Enterprises (NSE:ADANIENT) Forms Nashik Phata Road Subsidiary - Kalkine India"
+        "ADANIENT Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "Should You Think About Buying Adani Enterprises Limited (NSE:ADANIENT) Now? - Simply Wall St"
       ],
       "news_flag": false
     }
