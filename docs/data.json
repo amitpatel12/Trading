@@ -1,6 +1,6 @@
 {
-  "date": "Monday, 30 November 2026",
-  "updated": "18:40 IST",
+  "date": "Wednesday, 02 December 2026",
+  "updated": "02:10 IST",
   "mood": "positive",
   "cues": [
     {
@@ -16,17 +16,17 @@
     {
       "name": "India VIX",
       "value": 16.16,
-      "chg": -2.39
+      "chg": -2.36
     },
     {
       "name": "S&P 500",
-      "value": 7297.49,
-      "chg": 1.6
+      "value": 7415.0,
+      "chg": 0.96
     },
     {
       "name": "Nasdaq",
-      "value": 24129.5,
-      "chg": 2.31
+      "value": 24836.79,
+      "chg": 1.46
     },
     {
       "name": "Nikkei",
@@ -35,13 +35,13 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": 83.77,
-      "chg": 0.83
+      "value": 86.23,
+      "chg": 4.65
     },
     {
       "name": "USD/INR",
-      "value": 92.32,
-      "chg": -0.14
+      "value": 92.49,
+      "chg": -0.54
     }
   ],
   "warnings": [
@@ -49,10 +49,10 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance - NDTV",
-    "Stock Market Today: Gift Nifty, FII Inflows To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On November 30 - NDTV Profit",
-    "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky",
-    "Stock Market Today: Sensex Jumps 1,682 Points, Nifty Surges Above 26,150; Banking, IT Stocks Lead Rally - APAC Media"
+    "Stock market today: Sensex soars over 1,600 points, Nifty logs best month in 6 years; top reasons behind - The Times of India",
+    "Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets - BusinessLine",
+    "Stock Market Highlights, Sensex Today: Sensex Closes 530 Points Lower Amid Mixed Global Cues - NDTV",
+    "Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each - Business Standard"
   ],
   "buys": [
     {
@@ -61,7 +61,7 @@
       "atr": 36.60654290907099,
       "chg": 2.875008614794128,
       "rsi": 60.63628067450664,
-      "vol_ratio": 1.865932792858552,
+      "vol_ratio": 1.8669836550040133,
       "buy": 6,
       "sell": 0,
       "why_buy": [
@@ -89,9 +89,9 @@
         "Closed near the day's high"
       ],
       "headlines": [
+        "Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox",
         "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK",
-        "INFY Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - Univest"
+        "INFY Futures \u2013 Live Price Quote, Chart, OI & Performance - Kotak Neo"
       ],
       "news_flag": false
     },
@@ -101,7 +101,7 @@
       "atr": 46.97293655676043,
       "chg": 3.791293108313254,
       "rsi": 62.911660725796075,
-      "vol_ratio": 1.2863171186718232,
+      "vol_ratio": 1.2895658758447965,
       "buy": 6,
       "sell": 0,
       "why_buy": [
@@ -129,9 +129,9 @@
         "Closed near the day's high"
       ],
       "headlines": [
-        "Bharti Airtel Ltd. Share Price Today - Bharti Airtel Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "Bharti Airtel Stock Price Forecast. Should You Buy BHARTIARTL.NS? - StockInvest.us",
-        "Bharti Airtel (BHARTIARTL) Share Price Today (NSE), Market News - TechGraph"
+        "Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Chart - Upstox",
+        "Bharti Airtel Limited (NSE:BHARTIARTL) Just Reported First-Quarter Earnings: Have Analysts Changed Their Mind On The Stock? - Simply Wall St",
+        "Bharti Airtel (NSE: BHARTIARTL) Price Target 2026: Consensus, Broker Views and Q2 FY27 Drivers - Kalkine India"
       ],
       "news_flag": false
     },
@@ -141,7 +141,7 @@
       "atr": 29.435807984056876,
       "chg": 0.8477197741532772,
       "rsi": 57.431789890875955,
-      "vol_ratio": 3.3190910904254785,
+      "vol_ratio": 3.3200698508461106,
       "buy": 6,
       "sell": 0,
       "why_buy": [
@@ -168,7 +168,11 @@
         "Up 0.8% yesterday",
         "Closed near the day's high"
       ],
-      "headlines": [],
+      "headlines": [
+        "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart - Upstox",
+        "JSW Steel JSWSTEEL: KFin Technologies New Office Address - Kalkine India",
+        "JSW Steel (NSEI:JSWSTEEL) Stock Forecast & Analyst Predictions - Simply Wall St"
+      ],
       "news_flag": false
     }
   ],
@@ -179,7 +183,7 @@
       "atr": 75.89962586572265,
       "chg": -0.04922756914004234,
       "rsi": 44.77486636004665,
-      "vol_ratio": 2.9331212266232516,
+      "vol_ratio": 2.935343877712793,
       "buy": 0,
       "sell": 5,
       "why_buy": [],
