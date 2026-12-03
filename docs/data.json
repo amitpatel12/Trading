@@ -1,47 +1,47 @@
 {
-  "date": "Wednesday, 02 December 2026",
-  "updated": "02:10 IST",
+  "date": "Thursday, 03 December 2026",
+  "updated": "07:20 IST",
   "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 26150.55,
-      "chg": 2.12
+      "value": 25893.25,
+      "chg": -0.98
     },
     {
       "name": "Sensex",
-      "value": 85021.02,
-      "chg": 2.02
+      "value": 84483.08,
+      "chg": -0.63
     },
     {
       "name": "India VIX",
-      "value": 16.16,
-      "chg": -2.36
+      "value": 15.77,
+      "chg": -2.41
     },
     {
       "name": "S&P 500",
-      "value": 7415.0,
-      "chg": 0.96
+      "value": 7401.26,
+      "chg": -0.04
     },
     {
       "name": "Nasdaq",
-      "value": 24836.79,
-      "chg": 1.46
+      "value": 24689.01,
+      "chg": -0.45
     },
     {
       "name": "Nikkei",
-      "value": 60070.75,
-      "chg": 2.32
+      "value": 61259.66,
+      "chg": 1.5
     },
     {
       "name": "Crude (WTI)",
-      "value": 86.23,
-      "chg": 4.65
+      "value": 87.19,
+      "chg": 0.9
     },
     {
       "name": "USD/INR",
-      "value": 92.49,
-      "chg": -0.54
+      "value": 92.97,
+      "chg": 0.48
     }
   ],
   "warnings": [
@@ -49,129 +49,123 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock market today: Sensex soars over 1,600 points, Nifty logs best month in 6 years; top reasons behind - The Times of India",
-    "Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets - BusinessLine",
-    "Stock Market Highlights, Sensex Today: Sensex Closes 530 Points Lower Amid Mixed Global Cues - NDTV",
-    "Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each - Business Standard"
+    "Closing Bell: Nifty at 26,150, Sensex gains 1,682 pts; IT, metal, banks shine - Moneycontrol.com",
+    "Stock Market Highlights, Sensex Today: Sensex Closes 852 Points Lower As AI Trade Rebounds - NDTV",
+    "Stock Market Today: Gift Nifty, Oil Prices To Gold Rate; Five Key Factors That May Drive Sensex, Nifty 50 On December 2 - NDTV Profit",
+    "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains - India Infoline"
   ],
   "buys": [
     {
-      "symbol": "INFY",
-      "price": 1184.4000244140625,
-      "atr": 36.60654290907099,
-      "chg": 2.875008614794128,
-      "rsi": 60.63628067450664,
-      "vol_ratio": 1.8669836550040133,
-      "buy": 6,
+      "symbol": "TCS",
+      "price": 2625.10009765625,
+      "atr": 74.91256744286356,
+      "chg": 0.9576242962835657,
+      "rsi": 65.980147193855,
+      "vol_ratio": 0.7000011683237392,
+      "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Volume 1.9x average on a green day",
-        "Up 2.9% yesterday",
+        "RSI 66: strong but not overheated",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1184.4,
-      "stop": 1147.79,
-      "target": 1239.31,
-      "qty": 27,
-      "invest": 31979,
-      "max_loss": 988,
-      "profit": 1483,
+      "entry": 2625.1,
+      "stop": 2550.19,
+      "target": 2737.47,
+      "qty": 12,
+      "invest": 31501,
+      "max_loss": 899,
+      "profit": 1348,
       "side": "BUY",
-      "score": 6,
+      "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Volume 1.9x average on a green day",
-        "Up 2.9% yesterday",
+        "RSI 66: strong but not overheated",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox",
-        "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK",
-        "INFY Futures \u2013 Live Price Quote, Chart, OI & Performance - Kotak Neo"
+        "TCS Share Falls 4%; IT Stocks Slide as Nifty IT Declines 1.6% Amid Broader Market Sell-Off - Equitypandit",
+        "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "TCS stock falls after MHP acquisition: Brokerages bearish; Citi, HSBC flag integration risks, falling revenue - Moneycontrol.com"
       ],
       "news_flag": false
     },
     {
-      "symbol": "BHARTIARTL",
-      "price": 2146.300048828125,
-      "atr": 46.97293655676043,
-      "chg": 3.791293108313254,
-      "rsi": 62.911660725796075,
-      "vol_ratio": 1.2895658758447965,
-      "buy": 6,
+      "symbol": "AXISBANK",
+      "price": 1410.4000244140625,
+      "atr": 35.89942241059966,
+      "chg": 1.3946818414135587,
+      "rsi": 63.22617327227637,
+      "vol_ratio": 0.8066221468822492,
+      "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 63: strong but not overheated",
-        "Volume 1.3x average on a green day",
-        "Up 3.8% yesterday",
+        "Up 1.4% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 2146.3,
-      "stop": 2099.33,
-      "target": 2216.76,
-      "qty": 15,
-      "invest": 32195,
-      "max_loss": 705,
-      "profit": 1057,
+      "entry": 1410.4,
+      "stop": 1374.5,
+      "target": 1464.25,
+      "qty": 23,
+      "invest": 32439,
+      "max_loss": 826,
+      "profit": 1239,
       "side": "BUY",
-      "score": 6,
+      "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 63: strong but not overheated",
-        "Volume 1.3x average on a green day",
-        "Up 3.8% yesterday",
+        "Up 1.4% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Chart - Upstox",
-        "Bharti Airtel Limited (NSE:BHARTIARTL) Just Reported First-Quarter Earnings: Have Analysts Changed Their Mind On The Stock? - Simply Wall St",
-        "Bharti Airtel (NSE: BHARTIARTL) Price Target 2026: Consensus, Broker Views and Q2 FY27 Drivers - Kalkine India"
+        "Axis Bank Share Price Declines Nearly 1%; Kotak Neo Sees 15% Upside After Analyst Day - Kotak Neo",
+        "Axis Bank shares rise 2% despite weak market mood; what's driving gains? - Business Standard",
+        "Axis Bank (NSE:AXISBANK) Releases Key Insights from November 2026 Analyst and Investor Meeting - Kalkine Media"
       ],
-      "news_flag": false
+      "news_flag": true
     },
     {
-      "symbol": "JSWSTEEL",
-      "price": 1332.4000244140625,
-      "atr": 29.435807984056876,
-      "chg": 0.8477197741532772,
-      "rsi": 57.431789890875955,
-      "vol_ratio": 3.3200698508461106,
-      "buy": 6,
+      "symbol": "ASIANPAINT",
+      "price": 2586.39990234375,
+      "atr": 62.21693713508282,
+      "chg": 1.5828051978238111,
+      "rsi": 59.195374243884864,
+      "vol_ratio": 0.5354706118727038,
+      "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 57: strong but not overheated",
-        "Volume 3.3x average on a green day",
-        "Up 0.8% yesterday",
+        "RSI 59: strong but not overheated",
+        "Up 1.6% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1332.4,
-      "stop": 1302.96,
-      "target": 1376.55,
-      "qty": 25,
-      "invest": 33310,
-      "max_loss": 736,
-      "profit": 1104,
+      "entry": 2586.4,
+      "stop": 2524.18,
+      "target": 2679.73,
+      "qty": 12,
+      "invest": 31037,
+      "max_loss": 747,
+      "profit": 1120,
       "side": "BUY",
-      "score": 6,
+      "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 57: strong but not overheated",
-        "Volume 3.3x average on a green day",
-        "Up 0.8% yesterday",
+        "RSI 59: strong but not overheated",
+        "Up 1.6% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart - Upstox",
-        "JSW Steel JSWSTEEL: KFin Technologies New Office Address - Kalkine India",
-        "JSW Steel (NSEI:JSWSTEEL) Stock Forecast & Analyst Predictions - Simply Wall St"
+        "Asian Paints (NSEI:ASIANPAINT) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "ASIANPAINT Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+        "Asian Paints Ltd. Share Price Today - Asian Paints Ltd. Stock Price Live NSE/BSE - CNBC TV18"
       ],
       "news_flag": false
     }
@@ -179,39 +173,79 @@
   "sells": [
     {
       "symbol": "ADANIENT",
-      "price": 2639.10009765625,
-      "atr": 75.89962586572265,
-      "chg": -0.04922756914004234,
-      "rsi": 44.77486636004665,
-      "vol_ratio": 2.935343877712793,
+      "price": 2618.0,
+      "atr": 76.61821544016034,
+      "chg": -0.7995186569463075,
+      "rsi": 42.651435320234704,
+      "vol_ratio": 1.7847149097946047,
       "buy": 0,
-      "sell": 5,
+      "sell": 6,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 45: weak momentum",
-        "Volume 2.9x average on a red day",
+        "RSI 43: weak momentum",
+        "Volume 1.8x average on a red day",
+        "Down 0.8% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 2639.1,
-      "stop": 2715.0,
-      "target": 2525.25,
+      "entry": 2618.0,
+      "stop": 2694.62,
+      "target": 2503.07,
       "qty": 12,
-      "invest": 31669,
-      "max_loss": 911,
-      "profit": 1366,
+      "invest": 31416,
+      "max_loss": 919,
+      "profit": 1379,
       "side": "SELL",
-      "score": 5,
+      "score": 6,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 45: weak momentum",
-        "Volume 2.9x average on a red day",
+        "RSI 43: weak momentum",
+        "Volume 1.8x average on a red day",
+        "Down 0.8% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
         "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView",
         "ADANIENT Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
         "Should You Think About Buying Adani Enterprises Limited (NSE:ADANIENT) Now? - Simply Wall St"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "TATASTEEL",
+      "price": 163.02000427246094,
+      "atr": 5.212539343751987,
+      "chg": -1.6470562458757554,
+      "rsi": 36.48335951724115,
+      "vol_ratio": 0.8664332861643198,
+      "buy": 0,
+      "sell": 5,
+      "why_buy": [],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 36: weak momentum",
+        "Down 1.6% yesterday",
+        "Closed near the day's low"
+      ],
+      "entry": 163.02,
+      "stop": 168.23,
+      "target": 155.2,
+      "qty": 191,
+      "invest": 31137,
+      "max_loss": 996,
+      "profit": 1493,
+      "side": "SELL",
+      "score": 5,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 36: weak momentum",
+        "Down 1.6% yesterday",
+        "Closed near the day's low"
+      ],
+      "headlines": [
+        "Tata Steel (NSEI:TATASTEEL) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Tata Steel shares fall 1% despite relief in Rs 1,755 crore mining demand case - Moneycontrol.com",
+        "Tata Steel shares trade higher after Q1 profit rises 11% YoY to \u20b92,318 crore; what do analysts predict next? - Upstox"
       ],
       "news_flag": false
     }
