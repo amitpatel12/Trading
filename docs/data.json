@@ -1,251 +1,209 @@
 {
-  "date": "Thursday, 03 December 2026",
-  "updated": "07:20 IST",
-  "mood": "positive",
+  "date": "Friday, 04 December 2026",
+  "updated": "09:30 IST",
+  "mood": "negative",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25893.25,
-      "chg": -0.98
+      "value": 25666.35,
+      "chg": 0.07
     },
     {
       "name": "Sensex",
-      "value": 84483.08,
-      "chg": -0.63
+      "value": 83443.63,
+      "chg": 0.09
     },
     {
       "name": "India VIX",
-      "value": 15.77,
-      "chg": -2.41
+      "value": 15.68,
+      "chg": 2.42
     },
     {
       "name": "S&P 500",
-      "value": 7401.26,
-      "chg": -0.04
+      "value": 7405.98,
+      "chg": 0.06
     },
     {
       "name": "Nasdaq",
-      "value": 24689.01,
-      "chg": -0.45
+      "value": 24773.02,
+      "chg": 0.34
     },
     {
       "name": "Nikkei",
-      "value": 61259.66,
-      "chg": 1.5
+      "value": 60521.54,
+      "chg": -1.77
     },
     {
       "name": "Crude (WTI)",
-      "value": 87.19,
-      "chg": 0.9
+      "value": 83.67,
+      "chg": -3.82
     },
     {
       "name": "USD/INR",
-      "value": 92.97,
-      "chg": 0.48
+      "value": 92.84,
+      "chg": -0.16
     }
   ],
   "warnings": [
-    "Global markets are strong. Short picks need a higher score today."
+    "Global markets are weak. Buy picks need a higher score today."
   ],
   "demo": false,
   "market_news": [
-    "Closing Bell: Nifty at 26,150, Sensex gains 1,682 pts; IT, metal, banks shine - Moneycontrol.com",
-    "Stock Market Highlights, Sensex Today: Sensex Closes 852 Points Lower As AI Trade Rebounds - NDTV",
-    "Stock Market Today: Gift Nifty, Oil Prices To Gold Rate; Five Key Factors That May Drive Sensex, Nifty 50 On December 2 - NDTV Profit",
-    "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains - India Infoline"
+    "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
+    "Stock Market Today Live, December 4: Sensex, Nifty open flat as focus turns to RBI policy meet outcome - BusinessLine",
+    "Sensex Today | Stock Market LIVE Updates: Nifty around 25,600, Sensex flat; IT shines, all eyes on RBI policy - Moneycontrol.com",
+    "Stock Market Today: Gift Nifty To Crude Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 3 - NDTV Profit"
   ],
   "buys": [
     {
-      "symbol": "TCS",
-      "price": 2625.10009765625,
-      "atr": 74.91256744286356,
-      "chg": 0.9576242962835657,
-      "rsi": 65.980147193855,
-      "vol_ratio": 0.7000011683237392,
+      "symbol": "ITC",
+      "price": 301.6499938964844,
+      "atr": 6.313282135241383,
+      "chg": 0.8862855841084816,
+      "rsi": 60.494472771959465,
+      "vol_ratio": 0.052738682986730595,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 66: strong but not overheated",
-        "Up 1.0% yesterday",
+        "RSI 60: strong but not overheated",
+        "Up 0.9% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 2625.1,
-      "stop": 2550.19,
-      "target": 2737.47,
-      "qty": 12,
-      "invest": 31501,
-      "max_loss": 899,
-      "profit": 1348,
+      "entry": 301.65,
+      "stop": 295.34,
+      "target": 311.12,
+      "qty": 110,
+      "invest": 33181,
+      "max_loss": 694,
+      "profit": 1042,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 66: strong but not overheated",
-        "Up 1.0% yesterday",
+        "RSI 60: strong but not overheated",
+        "Up 0.9% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "TCS Share Falls 4%; IT Stocks Slide as Nifty IT Declines 1.6% Amid Broader Market Sell-Off - Equitypandit",
-        "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "TCS stock falls after MHP acquisition: Brokerages bearish; Citi, HSBC flag integration risks, falling revenue - Moneycontrol.com"
+        "ITC HOTELS LIMITED Share Price - Live NSE: ITCHOTELS Stock Price & Chart - Upstox",
+        "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing - Kotak Neo",
+        "ITC Hotels shares jump 9% as shares change hands in \u20b92,367-cr block deal - Business Standard"
       ],
       "news_flag": false
     },
     {
-      "symbol": "AXISBANK",
-      "price": 1410.4000244140625,
-      "atr": 35.89942241059966,
-      "chg": 1.3946818414135587,
-      "rsi": 63.22617327227637,
-      "vol_ratio": 0.8066221468822492,
+      "symbol": "SUNPHARMA",
+      "price": 1913.0,
+      "atr": 40.65283263039051,
+      "chg": 0.6577216521967966,
+      "rsi": 57.54044928828326,
+      "vol_ratio": 0.0277807850581449,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 63: strong but not overheated",
-        "Up 1.4% yesterday",
+        "RSI 58: strong but not overheated",
+        "Up 0.7% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1410.4,
-      "stop": 1374.5,
-      "target": 1464.25,
-      "qty": 23,
-      "invest": 32439,
-      "max_loss": 826,
-      "profit": 1239,
+      "entry": 1913.0,
+      "stop": 1872.35,
+      "target": 1973.98,
+      "qty": 17,
+      "invest": 32521,
+      "max_loss": 691,
+      "profit": 1037,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 63: strong but not overheated",
-        "Up 1.4% yesterday",
+        "RSI 58: strong but not overheated",
+        "Up 0.7% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Axis Bank Share Price Declines Nearly 1%; Kotak Neo Sees 15% Upside After Analyst Day - Kotak Neo",
-        "Axis Bank shares rise 2% despite weak market mood; what's driving gains? - Business Standard",
-        "Axis Bank (NSE:AXISBANK) Releases Key Insights from November 2026 Analyst and Investor Meeting - Kalkine Media"
+        "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+        "Sun Pharma gets NSE, BSE nod to reclassify Valia family as public shareholders - scanx.trade",
+        "Is It Smart To Buy Sun Pharmaceutical Industries Limited (NSE:SUNPHARMA) Before It Goes Ex-Dividend? - Simply Wall St"
       ],
-      "news_flag": true
+      "news_flag": false
     },
     {
       "symbol": "ASIANPAINT",
-      "price": 2586.39990234375,
-      "atr": 62.21693713508282,
-      "chg": 1.5828051978238111,
-      "rsi": 59.195374243884864,
-      "vol_ratio": 0.5354706118727038,
+      "price": 2612.0,
+      "atr": 58.610816304481105,
+      "chg": 0.9741746828592746,
+      "rsi": 61.38110079742699,
+      "vol_ratio": 0.0657212649648955,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 59: strong but not overheated",
-        "Up 1.6% yesterday",
+        "RSI 61: strong but not overheated",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 2586.4,
-      "stop": 2524.18,
-      "target": 2679.73,
+      "entry": 2612.0,
+      "stop": 2553.39,
+      "target": 2699.92,
       "qty": 12,
-      "invest": 31037,
-      "max_loss": 747,
-      "profit": 1120,
+      "invest": 31344,
+      "max_loss": 703,
+      "profit": 1055,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 59: strong but not overheated",
-        "Up 1.6% yesterday",
+        "RSI 61: strong but not overheated",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Asian Paints (NSEI:ASIANPAINT) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "ASIANPAINT Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
-        "Asian Paints Ltd. Share Price Today - Asian Paints Ltd. Stock Price Live NSE/BSE - CNBC TV18"
+        "Asian Paints Share Price - Live NSE: ASIANPAINT Stock Price & Chart - Upstox",
+        "Asian Paints shares jump 3% after Q4 beat; brokerages see up to 34% upside but divided on outlook - Moneycontrol.com",
+        "ASIANPAINT Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
       ],
       "news_flag": false
     }
   ],
   "sells": [
     {
-      "symbol": "ADANIENT",
-      "price": 2618.0,
-      "atr": 76.61821544016034,
-      "chg": -0.7995186569463075,
-      "rsi": 42.651435320234704,
-      "vol_ratio": 1.7847149097946047,
-      "buy": 0,
-      "sell": 6,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 43: weak momentum",
-        "Volume 1.8x average on a red day",
-        "Down 0.8% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 2618.0,
-      "stop": 2694.62,
-      "target": 2503.07,
-      "qty": 12,
-      "invest": 31416,
-      "max_loss": 919,
-      "profit": 1379,
-      "side": "SELL",
-      "score": 6,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 43: weak momentum",
-        "Volume 1.8x average on a red day",
-        "Down 0.8% yesterday",
-        "Closed near the day's low"
-      ],
-      "headlines": [
-        "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView",
-        "ADANIENT Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "Should You Think About Buying Adani Enterprises Limited (NSE:ADANIENT) Now? - Simply Wall St"
-      ],
-      "news_flag": false
-    },
-    {
       "symbol": "TATASTEEL",
-      "price": 163.02000427246094,
-      "atr": 5.212539343751987,
-      "chg": -1.6470562458757554,
-      "rsi": 36.48335951724115,
-      "vol_ratio": 0.8664332861643198,
+      "price": 160.02000427246094,
+      "atr": 4.729033622890982,
+      "chg": -0.6086929984714717,
+      "rsi": 33.784842757141305,
+      "vol_ratio": 0.09884700476911903,
       "buy": 0,
-      "sell": 5,
+      "sell": 4,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 36: weak momentum",
-        "Down 1.6% yesterday",
-        "Closed near the day's low"
+        "RSI 34: weak momentum",
+        "Down 0.6% yesterday"
       ],
-      "entry": 163.02,
-      "stop": 168.23,
-      "target": 155.2,
-      "qty": 191,
-      "invest": 31137,
-      "max_loss": 996,
-      "profit": 1493,
+      "entry": 160.02,
+      "stop": 164.75,
+      "target": 152.93,
+      "qty": 208,
+      "invest": 33284,
+      "max_loss": 984,
+      "profit": 1475,
       "side": "SELL",
-      "score": 5,
+      "score": 4,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 36: weak momentum",
-        "Down 1.6% yesterday",
-        "Closed near the day's low"
+        "RSI 34: weak momentum",
+        "Down 0.6% yesterday"
       ],
       "headlines": [
-        "Tata Steel (NSEI:TATASTEEL) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "Tata Steel shares fall 1% despite relief in Rs 1,755 crore mining demand case - Moneycontrol.com",
-        "Tata Steel shares trade higher after Q1 profit rises 11% YoY to \u20b92,318 crore; what do analysts predict next? - Upstox"
+        "Tata Steel Share Price - Live NSE: TATASTEEL Stock Price & Chart - Upstox",
+        "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition - Kotak Neo",
+        "APL Apollo Jumps 5% As Tata Steel Scraps Rs 28,000-Crore Deal. Two Brokerages Upgrade The Stock - NDTV Profit"
       ],
       "news_flag": false
     }
