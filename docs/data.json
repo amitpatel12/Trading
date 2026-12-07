@@ -1,47 +1,47 @@
 {
-  "date": "Friday, 04 December 2026",
-  "updated": "09:30 IST",
+  "date": "Monday, 07 December 2026",
+  "updated": "18:23 IST",
   "mood": "negative",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25666.35,
-      "chg": 0.07
+      "value": 25921.2,
+      "chg": 0.87
     },
     {
       "name": "Sensex",
-      "value": 83443.63,
-      "chg": 0.09
+      "value": 84478.13,
+      "chg": 0.81
     },
     {
       "name": "India VIX",
-      "value": 15.68,
-      "chg": 2.42
+      "value": 15.06,
+      "chg": 0.0
     },
     {
       "name": "S&P 500",
-      "value": 7405.98,
-      "chg": 0.06
+      "value": 7297.07,
+      "chg": -1.47
     },
     {
       "name": "Nasdaq",
-      "value": 24773.02,
-      "chg": 0.34
+      "value": 24186.78,
+      "chg": -2.37
     },
     {
       "name": "Nikkei",
-      "value": 60521.54,
-      "chg": -1.77
+      "value": 59623.36,
+      "chg": -0.54
     },
     {
       "name": "Crude (WTI)",
-      "value": 83.67,
-      "chg": -3.82
+      "value": 83.16,
+      "chg": 0.01
     },
     {
       "name": "USD/INR",
-      "value": 92.84,
-      "chg": -0.16
+      "value": 92.71,
+      "chg": 0.5
     }
   ],
   "warnings": [
@@ -49,165 +49,128 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
-    "Stock Market Today Live, December 4: Sensex, Nifty open flat as focus turns to RBI policy meet outcome - BusinessLine",
-    "Sensex Today | Stock Market LIVE Updates: Nifty around 25,600, Sensex flat; IT shines, all eyes on RBI policy - Moneycontrol.com",
-    "Stock Market Today: Gift Nifty To Crude Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 3 - NDTV Profit"
+    "Stock Market Highlights, Sensex Today: Sensex Closes 600 Points Higher Amid Weak Global Cues - NDTV",
+    "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky",
+    "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening - Kotak Neo"
   ],
   "buys": [
     {
-      "symbol": "ITC",
-      "price": 301.6499938964844,
-      "atr": 6.313282135241383,
-      "chg": 0.8862855841084816,
-      "rsi": 60.494472771959465,
-      "vol_ratio": 0.052738682986730595,
-      "buy": 5,
+      "symbol": "WIPRO",
+      "price": 200.89999389648438,
+      "atr": 5.321421971833589,
+      "chg": 2.7673989724807058,
+      "rsi": 62.717502642792404,
+      "vol_ratio": 1.7717985969574486,
+      "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 60: strong but not overheated",
-        "Up 0.9% yesterday",
+        "RSI 63: strong but not overheated",
+        "Volume 1.8x average on a green day",
+        "Up 2.8% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 301.65,
-      "stop": 295.34,
-      "target": 311.12,
-      "qty": 110,
-      "invest": 33181,
-      "max_loss": 694,
-      "profit": 1042,
+      "entry": 200.9,
+      "stop": 195.58,
+      "target": 208.88,
+      "qty": 165,
+      "invest": 33148,
+      "max_loss": 878,
+      "profit": 1317,
       "side": "BUY",
-      "score": 5,
+      "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 60: strong but not overheated",
-        "Up 0.9% yesterday",
+        "RSI 63: strong but not overheated",
+        "Volume 1.8x average on a green day",
+        "Up 2.8% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [],
+      "news_flag": false
+    },
+    {
+      "symbol": "DRREDDY",
+      "price": 1437.0,
+      "atr": 29.928882383503186,
+      "chg": 3.859498797074501,
+      "rsi": 66.62924510729813,
+      "vol_ratio": 2.7814092430253297,
+      "buy": 6,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 67: strong but not overheated",
+        "Volume 2.8x average on a green day",
+        "Up 3.9% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 1437.0,
+      "stop": 1407.07,
+      "target": 1481.89,
+      "qty": 23,
+      "invest": 33051,
+      "max_loss": 688,
+      "profit": 1033,
+      "side": "BUY",
+      "score": 6,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 67: strong but not overheated",
+        "Volume 2.8x average on a green day",
+        "Up 3.9% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "ITC HOTELS LIMITED Share Price - Live NSE: ITCHOTELS Stock Price & Chart - Upstox",
-        "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing - Kotak Neo",
-        "ITC Hotels shares jump 9% as shares change hands in \u20b92,367-cr block deal - Business Standard"
+        "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE - scanx.trade",
+        "Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart - Upstox",
+        "Dr. Reddy's Laboratories (NSEI:DRREDDY) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
       "news_flag": false
     },
     {
-      "symbol": "SUNPHARMA",
-      "price": 1913.0,
-      "atr": 40.65283263039051,
-      "chg": 0.6577216521967966,
-      "rsi": 57.54044928828326,
-      "vol_ratio": 0.0277807850581449,
+      "symbol": "TCS",
+      "price": 2664.60009765625,
+      "atr": 78.9645593377494,
+      "chg": 4.6582913454929376,
+      "rsi": 64.21115754890936,
+      "vol_ratio": 1.757619727826797,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 58: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 64: strong but not overheated",
+        "Volume 1.8x average on a green day",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1913.0,
-      "stop": 1872.35,
-      "target": 1973.98,
-      "qty": 17,
-      "invest": 32521,
-      "max_loss": 691,
-      "profit": 1037,
-      "side": "BUY",
-      "score": 5,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 58: strong but not overheated",
-        "Up 0.7% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
-        "Sun Pharma gets NSE, BSE nod to reclassify Valia family as public shareholders - scanx.trade",
-        "Is It Smart To Buy Sun Pharmaceutical Industries Limited (NSE:SUNPHARMA) Before It Goes Ex-Dividend? - Simply Wall St"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "price": 2612.0,
-      "atr": 58.610816304481105,
-      "chg": 0.9741746828592746,
-      "rsi": 61.38110079742699,
-      "vol_ratio": 0.0657212649648955,
-      "buy": 5,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Up 1.0% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 2612.0,
-      "stop": 2553.39,
-      "target": 2699.92,
+      "entry": 2664.6,
+      "stop": 2585.64,
+      "target": 2783.05,
       "qty": 12,
-      "invest": 31344,
-      "max_loss": 703,
-      "profit": 1055,
+      "invest": 31975,
+      "max_loss": 948,
+      "profit": 1421,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Up 1.0% yesterday",
+        "RSI 64: strong but not overheated",
+        "Volume 1.8x average on a green day",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Asian Paints Share Price - Live NSE: ASIANPAINT Stock Price & Chart - Upstox",
-        "Asian Paints shares jump 3% after Q4 beat; brokerages see up to 34% upside but divided on outlook - Moneycontrol.com",
-        "ASIANPAINT Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "TCS Share Price - Upstox",
+        "Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff - Kotak Neo",
+        "Tata Consultancy Services Ltd (TCS) Share Price Today, Live Chart and News - TechGraph"
       ],
       "news_flag": false
     }
   ],
-  "sells": [
-    {
-      "symbol": "TATASTEEL",
-      "price": 160.02000427246094,
-      "atr": 4.729033622890982,
-      "chg": -0.6086929984714717,
-      "rsi": 33.784842757141305,
-      "vol_ratio": 0.09884700476911903,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 34: weak momentum",
-        "Down 0.6% yesterday"
-      ],
-      "entry": 160.02,
-      "stop": 164.75,
-      "target": 152.93,
-      "qty": 208,
-      "invest": 33284,
-      "max_loss": 984,
-      "profit": 1475,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 34: weak momentum",
-        "Down 0.6% yesterday"
-      ],
-      "headlines": [
-        "Tata Steel Share Price - Live NSE: TATASTEEL Stock Price & Chart - Upstox",
-        "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition - Kotak Neo",
-        "APL Apollo Jumps 5% As Tata Steel Scraps Rs 28,000-Crore Deal. Two Brokerages Upgrade The Stock - NDTV Profit"
-      ],
-      "news_flag": false
-    }
-  ],
+  "sells": [],
   "capital": 100000,
   "loss_limit": 2000
 }
