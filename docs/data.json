@@ -1,47 +1,47 @@
 {
-  "date": "Monday, 07 December 2026",
-  "updated": "18:23 IST",
+  "date": "Tuesday, 08 December 2026",
+  "updated": "19:33 IST",
   "mood": "negative",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25921.2,
-      "chg": 0.87
+      "value": 25935.35,
+      "chg": 0.05
     },
     {
       "name": "Sensex",
-      "value": 84478.13,
-      "chg": 0.81
+      "value": 84539.02,
+      "chg": 0.07
     },
     {
       "name": "India VIX",
-      "value": 15.06,
-      "chg": 0.0
+      "value": 14.43,
+      "chg": -3.53
     },
     {
       "name": "S&P 500",
-      "value": 7297.07,
-      "chg": -1.47
+      "value": 7222.54,
+      "chg": -1.02
     },
     {
       "name": "Nasdaq",
-      "value": 24186.78,
-      "chg": -2.37
+      "value": 23826.04,
+      "chg": -1.49
     },
     {
       "name": "Nikkei",
-      "value": 59623.36,
-      "chg": -0.54
+      "value": 60012.33,
+      "chg": 0.65
     },
     {
       "name": "Crude (WTI)",
-      "value": 83.16,
-      "chg": 0.01
+      "value": 82.19,
+      "chg": 0.74
     },
     {
       "name": "USD/INR",
-      "value": 92.71,
-      "chg": 0.5
+      "value": 92.53,
+      "chg": -0.48
     }
   ],
   "warnings": [
@@ -49,128 +49,211 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Highlights, Sensex Today: Sensex Closes 600 Points Higher Amid Weak Global Cues - NDTV",
-    "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-    "Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky",
-    "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening - Kotak Neo"
+    "Stock Market Highlights, Sensex Today: Sensex, Nifty Close Flat As Oil Prices Fall - NDTV",
+    "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers - BusinessLine",
+    "Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines - Business Standard",
+    "Sensex Today | Stock Market Highlights: Market rally fizzles towards close; Sensex, Nifty end marginally lower - CNBC TV18"
   ],
   "buys": [
     {
-      "symbol": "WIPRO",
-      "price": 200.89999389648438,
-      "atr": 5.321421971833589,
-      "chg": 2.7673989724807058,
-      "rsi": 62.717502642792404,
-      "vol_ratio": 1.7717985969574486,
+      "symbol": "TITAN",
+      "price": 4828.7001953125,
+      "atr": 122.22059667914488,
+      "chg": 3.4337309639705937,
+      "rsi": 58.43194125995574,
+      "vol_ratio": 1.8727618411955456,
       "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 63: strong but not overheated",
-        "Volume 1.8x average on a green day",
-        "Up 2.8% yesterday",
+        "RSI 58: strong but not overheated",
+        "Volume 1.9x average on a green day",
+        "Up 3.4% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 200.9,
-      "stop": 195.58,
-      "target": 208.88,
-      "qty": 165,
-      "invest": 33148,
-      "max_loss": 878,
-      "profit": 1317,
+      "entry": 4828.7,
+      "stop": 4706.48,
+      "target": 5012.03,
+      "qty": 6,
+      "invest": 28972,
+      "max_loss": 733,
+      "profit": 1100,
       "side": "BUY",
       "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 63: strong but not overheated",
-        "Volume 1.8x average on a green day",
-        "Up 2.8% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [],
-      "news_flag": false
-    },
-    {
-      "symbol": "DRREDDY",
-      "price": 1437.0,
-      "atr": 29.928882383503186,
-      "chg": 3.859498797074501,
-      "rsi": 66.62924510729813,
-      "vol_ratio": 2.7814092430253297,
-      "buy": 6,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 67: strong but not overheated",
-        "Volume 2.8x average on a green day",
-        "Up 3.9% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 1437.0,
-      "stop": 1407.07,
-      "target": 1481.89,
-      "qty": 23,
-      "invest": 33051,
-      "max_loss": 688,
-      "profit": 1033,
-      "side": "BUY",
-      "score": 6,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 67: strong but not overheated",
-        "Volume 2.8x average on a green day",
-        "Up 3.9% yesterday",
+        "RSI 58: strong but not overheated",
+        "Volume 1.9x average on a green day",
+        "Up 3.4% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE - scanx.trade",
-        "Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart - Upstox",
-        "Dr. Reddy's Laboratories (NSEI:DRREDDY) Stock Forecast & Analyst Predictions - Simply Wall St"
+        "Titan Company Share Price - Upstox",
+        "Titan (NSEI:TITAN) - Stock Analysis - Simply Wall St",
+        "Titan Company Ltd (TITAN) Share Price Today, Live Chart and News - TechGraph"
       ],
       "news_flag": false
     },
     {
-      "symbol": "TCS",
-      "price": 2664.60009765625,
-      "atr": 78.9645593377494,
-      "chg": 4.6582913454929376,
-      "rsi": 64.21115754890936,
-      "vol_ratio": 1.757619727826797,
+      "symbol": "HEROMOTOCO",
+      "price": 5575.0,
+      "atr": 160.42157703633245,
+      "chg": 2.9547553093259404,
+      "rsi": 56.348194482954504,
+      "vol_ratio": 1.703917944720351,
+      "buy": 6,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 56: strong but not overheated",
+        "Volume 1.7x average on a green day",
+        "Up 3.0% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 5575.0,
+      "stop": 5414.58,
+      "target": 5815.63,
+      "qty": 5,
+      "invest": 27875,
+      "max_loss": 802,
+      "profit": 1203,
+      "side": "BUY",
+      "score": 6,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 56: strong but not overheated",
+        "Volume 1.7x average on a green day",
+        "Up 3.0% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "Hero MotoCorp (NSE:HEROMOTOCO) Could Be A Buy For Its Upcoming Dividend - Simply Wall St",
+        "Hero MotoCorp (NSE:HEROMOTOCO) October 2026 Sales: 7,34,403 Units, Up 16% YoY - Kalkine India",
+        "HEROMOTOCO Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "INFY",
+      "price": 1228.9000244140625,
+      "atr": 37.619906327060235,
+      "chg": 0.5728782928338783,
+      "rsi": 65.31531320287871,
+      "vol_ratio": 2.01515691186809,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 64: strong but not overheated",
-        "Volume 1.8x average on a green day",
-        "Closed near the day's high"
+        "RSI 65: strong but not overheated",
+        "Volume 2.0x average on a green day",
+        "Up 0.6% yesterday"
       ],
       "why_sell": [],
-      "entry": 2664.6,
-      "stop": 2585.64,
-      "target": 2783.05,
-      "qty": 12,
-      "invest": 31975,
-      "max_loss": 948,
-      "profit": 1421,
+      "entry": 1228.9,
+      "stop": 1191.28,
+      "target": 1285.33,
+      "qty": 26,
+      "invest": 31951,
+      "max_loss": 978,
+      "profit": 1467,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 64: strong but not overheated",
-        "Volume 1.8x average on a green day",
-        "Closed near the day's high"
+        "RSI 65: strong but not overheated",
+        "Volume 2.0x average on a green day",
+        "Up 0.6% yesterday"
       ],
       "headlines": [
-        "TCS Share Price - Upstox",
-        "Indian IT Stocks Rally 1.96% as TCS, Infosys and Tech Mahindra Gain Despite Global Tech Selloff - Kotak Neo",
-        "Tata Consultancy Services Ltd (TCS) Share Price Today, Live Chart and News - TechGraph"
+        "Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox",
+        "Infosys Limited (INFY.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "Infosys Submits Application for Promoter Group Reclassification to Stock Exchanges - scanx.trade"
       ],
       "news_flag": false
     }
   ],
-  "sells": [],
+  "sells": [
+    {
+      "symbol": "ADANIENT",
+      "price": 2566.800048828125,
+      "atr": 70.67416485867197,
+      "chg": -1.8018996623930805,
+      "rsi": 37.595963616705056,
+      "vol_ratio": 1.5074431400353334,
+      "buy": 0,
+      "sell": 6,
+      "why_buy": [],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 38: weak momentum",
+        "Volume 1.5x average on a red day",
+        "Down 1.8% yesterday",
+        "Closed near the day's low"
+      ],
+      "entry": 2566.8,
+      "stop": 2637.47,
+      "target": 2460.79,
+      "qty": 12,
+      "invest": 30802,
+      "max_loss": 848,
+      "profit": 1272,
+      "side": "SELL",
+      "score": 6,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 38: weak momentum",
+        "Volume 1.5x average on a red day",
+        "Down 1.8% yesterday",
+        "Closed near the day's low"
+      ],
+      "headlines": [
+        "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView",
+        "Adani Enterprises (NSEI:ADANIENT) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Adani Group shares under pressure; Adani Ent, Green, Energy slip up to 10% - Business Standard"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "RELIANCE",
+      "price": 1327.0999755859375,
+      "atr": 28.318708016367903,
+      "chg": -0.8887247508635121,
+      "rsi": 49.812610612497835,
+      "vol_ratio": 1.4634097633621348,
+      "buy": 0,
+      "sell": 4,
+      "why_buy": [],
+      "why_sell": [
+        "RSI 50: weak momentum",
+        "Volume 1.5x average on a red day",
+        "Down 0.9% yesterday",
+        "Closed near the day's low"
+      ],
+      "entry": 1327.1,
+      "stop": 1355.42,
+      "target": 1284.62,
+      "qty": 25,
+      "invest": 33177,
+      "max_loss": 708,
+      "profit": 1062,
+      "side": "SELL",
+      "score": 4,
+      "reasons": [
+        "RSI 50: weak momentum",
+        "Volume 1.5x average on a red day",
+        "Down 0.9% yesterday",
+        "Closed near the day's low"
+      ],
+      "headlines": [
+        "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
+        "Reliance Industries Share Price Hits 52-Week Low: 5 Reasons Behind The RIL Stock Decline - Kotak Neo",
+        "Reliance Industries Ltd (RELIANCE) Share Price Today, Live Chart and News - TechGraph"
+      ],
+      "news_flag": false
+    }
+  ],
   "capital": 100000,
   "loss_limit": 2000
 }
