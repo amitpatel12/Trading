@@ -1,32 +1,32 @@
 {
-  "date": "Tuesday, 08 December 2026",
-  "updated": "19:33 IST",
-  "mood": "negative",
+  "date": "Wednesday, 09 December 2026",
+  "updated": "21:39 IST",
+  "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25935.35,
-      "chg": 0.05
+      "value": 25963.35,
+      "chg": 0.11
     },
     {
       "name": "Sensex",
-      "value": 84539.02,
-      "chg": 0.07
+      "value": 84492.79,
+      "chg": 0.1
     },
     {
       "name": "India VIX",
       "value": 14.43,
-      "chg": -3.53
+      "chg": 0.02
     },
     {
       "name": "S&P 500",
-      "value": 7222.54,
-      "chg": -1.02
+      "value": 7263.69,
+      "chg": 0.09
     },
     {
       "name": "Nasdaq",
-      "value": 23826.04,
-      "chg": -1.49
+      "value": 24105.54,
+      "chg": 0.33
     },
     {
       "name": "Nikkei",
@@ -35,141 +35,141 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": 82.19,
-      "chg": 0.74
+      "value": 82.25,
+      "chg": -0.05
     },
     {
       "name": "USD/INR",
-      "value": 92.53,
-      "chg": -0.48
+      "value": 92.43,
+      "chg": -0.32
     }
   ],
   "warnings": [
-    "Global markets are weak. Buy picks need a higher score today."
+    "Global markets are strong. Short picks need a higher score today."
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Highlights, Sensex Today: Sensex, Nifty Close Flat As Oil Prices Fall - NDTV",
-    "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers - BusinessLine",
-    "Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines - Business Standard",
-    "Sensex Today | Stock Market Highlights: Market rally fizzles towards close; Sensex, Nifty end marginally lower - CNBC TV18"
+    "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
+    "Stock Market Today (December 9): Sensex, Nifty Open Higher; Investors Track Oil Prices, Saudi-Houthi Tensions, - Times Now",
+    "Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "Stock Market Today: Sensex, Nifty Trade Higher - HDFC Sky"
   ],
   "buys": [
     {
-      "symbol": "TITAN",
-      "price": 4828.7001953125,
-      "atr": 122.22059667914488,
-      "chg": 3.4337309639705937,
-      "rsi": 58.43194125995574,
-      "vol_ratio": 1.8727618411955456,
+      "symbol": "WIPRO",
+      "price": 204.2899932861328,
+      "atr": 5.355277108879618,
+      "chg": 0.9537421772880306,
+      "rsi": 65.7698330147241,
+      "vol_ratio": 1.3332944116473389,
       "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 58: strong but not overheated",
-        "Volume 1.9x average on a green day",
-        "Up 3.4% yesterday",
+        "RSI 66: strong but not overheated",
+        "Volume 1.3x average on a green day",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 4828.7,
-      "stop": 4706.48,
-      "target": 5012.03,
-      "qty": 6,
-      "invest": 28972,
-      "max_loss": 733,
-      "profit": 1100,
+      "entry": 204.29,
+      "stop": 198.93,
+      "target": 212.32,
+      "qty": 163,
+      "invest": 33299,
+      "max_loss": 873,
+      "profit": 1309,
       "side": "BUY",
       "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 58: strong but not overheated",
-        "Volume 1.9x average on a green day",
-        "Up 3.4% yesterday",
+        "RSI 66: strong but not overheated",
+        "Volume 1.3x average on a green day",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Titan Company Share Price - Upstox",
-        "Titan (NSEI:TITAN) - Stock Analysis - Simply Wall St",
-        "Titan Company Ltd (TITAN) Share Price Today, Live Chart and News - TechGraph"
+        "Wipro Share/Stock Price Live Today Live NSE/BSE - BusinessLine",
+        "Wipro Share Price Falls Nearly 2% as Nifty IT Index Slumps 2.5%: Key Reasons Behind the Decline - Kotak Neo",
+        "Wipro (NSE:WIPRO) Allots Shares Under 2004, 2007 and 2024 Employee Stock Plans - Kalkine India"
       ],
-      "news_flag": false
+      "news_flag": true
     },
     {
-      "symbol": "HEROMOTOCO",
-      "price": 5575.0,
-      "atr": 160.42157703633245,
-      "chg": 2.9547553093259404,
-      "rsi": 56.348194482954504,
-      "vol_ratio": 1.703917944720351,
-      "buy": 6,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Volume 1.7x average on a green day",
-        "Up 3.0% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 5575.0,
-      "stop": 5414.58,
-      "target": 5815.63,
-      "qty": 5,
-      "invest": 27875,
-      "max_loss": 802,
-      "profit": 1203,
-      "side": "BUY",
-      "score": 6,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Volume 1.7x average on a green day",
-        "Up 3.0% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Hero MotoCorp (NSE:HEROMOTOCO) Could Be A Buy For Its Upcoming Dividend - Simply Wall St",
-        "Hero MotoCorp (NSE:HEROMOTOCO) October 2026 Sales: 7,34,403 Units, Up 16% YoY - Kalkine India",
-        "HEROMOTOCO Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "INFY",
-      "price": 1228.9000244140625,
-      "atr": 37.619906327060235,
-      "chg": 0.5728782928338783,
-      "rsi": 65.31531320287871,
-      "vol_ratio": 2.01515691186809,
+      "symbol": "TCS",
+      "price": 2693.0,
+      "atr": 79.73029511652838,
+      "chg": 0.9710885004469816,
+      "rsi": 65.86455994653429,
+      "vol_ratio": 1.4401242597981805,
       "buy": 5,
-      "sell": 0,
+      "sell": 1,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 65: strong but not overheated",
-        "Volume 2.0x average on a green day",
-        "Up 0.6% yesterday"
+        "RSI 66: strong but not overheated",
+        "Volume 1.4x average on a green day",
+        "Up 1.0% yesterday"
       ],
-      "why_sell": [],
-      "entry": 1228.9,
-      "stop": 1191.28,
-      "target": 1285.33,
-      "qty": 26,
-      "invest": 31951,
-      "max_loss": 978,
-      "profit": 1467,
+      "why_sell": [
+        "Closed near the day's low"
+      ],
+      "entry": 2693.0,
+      "stop": 2613.27,
+      "target": 2812.6,
+      "qty": 12,
+      "invest": 32316,
+      "max_loss": 957,
+      "profit": 1435,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 65: strong but not overheated",
-        "Volume 2.0x average on a green day",
-        "Up 0.6% yesterday"
+        "RSI 66: strong but not overheated",
+        "Volume 1.4x average on a green day",
+        "Up 1.0% yesterday"
       ],
       "headlines": [
-        "Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox",
-        "Infosys Limited (INFY.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "Infosys Submits Application for Promoter Group Reclassification to Stock Exchanges - scanx.trade"
+        "TCS Share Price - Upstox",
+        "TCS Share Price Today - Tata Consultancy Services on NSE/BSE - scanx.trade",
+        "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "price": 1937.0999755859375,
+      "atr": 41.80461396965778,
+      "chg": 0.8906237284342478,
+      "rsi": 60.0295065106418,
+      "vol_ratio": 0.8252127046045458,
+      "buy": 5,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 60: strong but not overheated",
+        "Up 0.9% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 1937.1,
+      "stop": 1895.3,
+      "target": 1999.81,
+      "qty": 17,
+      "invest": 32931,
+      "max_loss": 711,
+      "profit": 1066,
+      "side": "BUY",
+      "score": 5,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 60: strong but not overheated",
+        "Up 0.9% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "Sun Pharma Advanced Research Share Price - Live NSE: SPARC Stock Price & Chart - Upstox",
+        "Sun Pharma Share Price Rises After USFDA Approves ILUMYA for Psoriatic Arthritis Treatment - Kotak Neo",
+        "Sun Pharmaceutical Industries (NSEI:SUNPHARMA) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
       "news_flag": false
     }
@@ -177,79 +177,79 @@
   "sells": [
     {
       "symbol": "ADANIENT",
-      "price": 2566.800048828125,
-      "atr": 70.67416485867197,
-      "chg": -1.8018996623930805,
-      "rsi": 37.595963616705056,
-      "vol_ratio": 1.5074431400353334,
+      "price": 2514.0,
+      "atr": 70.68836153784535,
+      "chg": -2.057037861294686,
+      "rsi": 32.70559645296288,
+      "vol_ratio": 1.4323118613985297,
       "buy": 0,
       "sell": 6,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 38: weak momentum",
-        "Volume 1.5x average on a red day",
-        "Down 1.8% yesterday",
+        "RSI 33: weak momentum",
+        "Volume 1.4x average on a red day",
+        "Down 2.1% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 2566.8,
-      "stop": 2637.47,
-      "target": 2460.79,
-      "qty": 12,
-      "invest": 30802,
-      "max_loss": 848,
-      "profit": 1272,
+      "entry": 2514.0,
+      "stop": 2584.69,
+      "target": 2407.97,
+      "qty": 13,
+      "invest": 32682,
+      "max_loss": 919,
+      "profit": 1378,
       "side": "SELL",
       "score": 6,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 38: weak momentum",
-        "Volume 1.5x average on a red day",
-        "Down 1.8% yesterday",
+        "RSI 33: weak momentum",
+        "Volume 1.4x average on a red day",
+        "Down 2.1% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
         "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView",
         "Adani Enterprises (NSEI:ADANIENT) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "Adani Group shares under pressure; Adani Ent, Green, Energy slip up to 10% - Business Standard"
+        "Adani Group stocks decline: Adani Enterprises down nearly 10%, Adani Ports slips over 6%; key developments - Upstox"
       ],
       "news_flag": false
     },
     {
-      "symbol": "RELIANCE",
-      "price": 1327.0999755859375,
-      "atr": 28.318708016367903,
-      "chg": -0.8887247508635121,
-      "rsi": 49.812610612497835,
-      "vol_ratio": 1.4634097633621348,
+      "symbol": "TATASTEEL",
+      "price": 163.75,
+      "atr": 4.440433875250273,
+      "chg": -1.1171534029770447,
+      "rsi": 40.54135773272905,
+      "vol_ratio": 0.5382968992702397,
       "buy": 0,
-      "sell": 4,
+      "sell": 5,
       "why_buy": [],
       "why_sell": [
-        "RSI 50: weak momentum",
-        "Volume 1.5x average on a red day",
-        "Down 0.9% yesterday",
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 41: weak momentum",
+        "Down 1.1% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 1327.1,
-      "stop": 1355.42,
-      "target": 1284.62,
-      "qty": 25,
-      "invest": 33177,
-      "max_loss": 708,
-      "profit": 1062,
+      "entry": 163.75,
+      "stop": 168.19,
+      "target": 157.09,
+      "qty": 203,
+      "invest": 33241,
+      "max_loss": 901,
+      "profit": 1352,
       "side": "SELL",
-      "score": 4,
+      "score": 5,
       "reasons": [
-        "RSI 50: weak momentum",
-        "Volume 1.5x average on a red day",
-        "Down 0.9% yesterday",
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 41: weak momentum",
+        "Down 1.1% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
-        "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
-        "Reliance Industries Share Price Hits 52-Week Low: 5 Reasons Behind The RIL Stock Decline - Kotak Neo",
-        "Reliance Industries Ltd (RELIANCE) Share Price Today, Live Chart and News - TechGraph"
+        "Tata Steel (NSEI:TATASTEEL) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Tata Steel shares fall 1% despite relief in Rs 1,755 crore mining demand case - Moneycontrol.com",
+        "Tata Steel Share Price Falls Almost 3% Despite 16% Rise In Q2 Net Profit ; Overseas Business Risks Remain - Kotak Neo"
       ],
       "news_flag": false
     }
