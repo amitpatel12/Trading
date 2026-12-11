@@ -1,7 +1,7 @@
 {
-  "date": "Thursday, 10 December 2026",
-  "updated": "23:22 IST",
-  "mood": "negative",
+  "date": "Saturday, 12 December 2026",
+  "updated": "00:40 IST",
+  "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
@@ -10,8 +10,8 @@
     },
     {
       "name": "Sensex",
-      "value": 83968.29,
-      "chg": -0.64
+      "value": 83839.77,
+      "chg": -0.8
     },
     {
       "name": "India VIX",
@@ -20,48 +20,48 @@
     },
     {
       "name": "S&P 500",
-      "value": 7092.77,
-      "chg": -2.28
+      "value": 7091.59,
+      "chg": 0.64
     },
     {
       "name": "Nasdaq",
-      "value": 23526.64,
-      "chg": -2.23
+      "value": 23609.73,
+      "chg": 1.18
     },
     {
       "name": "Nikkei",
-      "value": 59354.99,
-      "chg": -1.1
+      "value": 59814.04,
+      "chg": 0.77
     },
     {
       "name": "Crude (WTI)",
-      "value": 82.04,
-      "chg": 0.04
+      "value": 77.51,
+      "chg": -5.37
     },
     {
       "name": "USD/INR",
-      "value": 92.66,
-      "chg": 0.12
+      "value": 92.32,
+      "chg": -0.19
     }
   ],
   "warnings": [
-    "Global markets are weak. Buy picks need a higher score today."
+    "Global markets are strong. Short picks need a higher score today."
   ],
   "demo": false,
   "market_news": [
-    "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate - NDTV",
-    "Stock Market Today: Gift Nifty, FII Selling To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 9 - NDTV Profit",
-    "Share Market Today, Dec 10: Sensex Up, Nifty Down at Open - HDFC Sky",
-    "Stock Market Today: Sensex Ends Lower, Nifty Closes Weak on Expiry Day; SAIL, Mphasis in Focus - APAC Media"
+    "Stock Market Today: Nifty, Sensex See A Negative Start After Wall Street Rout, Asian Markets plunged - Outlook Money",
+    "Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine",
+    "Stock Market Today Live Updates: Sensex rises 765.42 points to settle at 84,605.19; Nifty above 25,920 - The Times of India",
+    "Why Markets Are Rising Today? Sensex Recovers 1,150 Points From Day's Low, Nifty Above 25,800; Three Reasons Explained - NDTV Profit"
   ],
   "buys": [
     {
       "symbol": "BEL",
       "price": 419.29998779296875,
-      "atr": 9.420994102982709,
+      "atr": 9.420745348390323,
       "chg": 1.8459983873198693,
-      "rsi": 61.31994116584906,
-      "vol_ratio": 1.4669012759387496,
+      "rsi": 61.33135205152225,
+      "vol_ratio": 1.4505737293822125,
       "buy": 6,
       "sell": 0,
       "why_buy": [
@@ -89,9 +89,81 @@
         "Closed near the day's high"
       ],
       "headlines": [
-        "BEL Share Price - Upstox",
         "BEL Shares Gain After Securing \u20b9755 Crore in Additional Defence Orders Across Major Equipment Segments - Kotak Neo",
-        "Defence shares extend decline for 2nd session; BEL, MTAR drag index as HAL bucks trend; check gainers and... - Moneycontrol.com"
+        "Bharat Dynamics Share Price - Live NSE: BDL Stock Price & Chart - Upstox",
+        "Bharat Electronics Ltd (BEL) Share Price Today, Live Chart and News - TechGraph"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "MARUTI",
+      "price": 13659.0,
+      "atr": 307.4482735463296,
+      "chg": 1.1777777777777887,
+      "rsi": 60.669088727374024,
+      "vol_ratio": 0.6198950768836526,
+      "buy": 4,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 61: strong but not overheated",
+        "Up 1.2% yesterday"
+      ],
+      "why_sell": [],
+      "entry": 13659.0,
+      "stop": 13351.55,
+      "target": 14120.17,
+      "qty": 2,
+      "invest": 27318,
+      "max_loss": 615,
+      "profit": 922,
+      "side": "BUY",
+      "score": 4,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 61: strong but not overheated",
+        "Up 1.2% yesterday"
+      ],
+      "headlines": [
+        "Will Maruti reclaim \u20b915,000-mark in next 3 months? Analyst flags key hurdle - Business Standard",
+        "Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com",
+        "MARUTI Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "TITAN",
+      "price": 4813.7001953125,
+      "atr": 125.28662001667438,
+      "chg": 1.0050860839325715,
+      "rsi": 56.87897821706918,
+      "vol_ratio": 0.9263485695124772,
+      "buy": 4,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 57: strong but not overheated",
+        "Up 1.0% yesterday"
+      ],
+      "why_sell": [],
+      "entry": 4813.7,
+      "stop": 4688.41,
+      "target": 5001.63,
+      "qty": 6,
+      "invest": 28882,
+      "max_loss": 752,
+      "profit": 1128,
+      "side": "BUY",
+      "score": 4,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 57: strong but not overheated",
+        "Up 1.0% yesterday"
+      ],
+      "headlines": [
+        "PC Jeweller Share Price Falls Over 8%, Kalyan Jewellers and Titan Slide. Check Reasons Behind the Fall - Kotak Neo",
+        "Titan shares jump 6% to hit 52-wk high as Q4 PAT soars 35% YoY, revenue 46% - Business Standard",
+        "Titan Company Ltd (TITAN) Share Price Today, Live Chart and News - TechGraph"
       ],
       "news_flag": false
     }
@@ -100,10 +172,10 @@
     {
       "symbol": "TATASTEEL",
       "price": 162.16000366210938,
-      "atr": 4.310552645992907,
+      "atr": 4.310357541763552,
       "chg": -0.9709901300095414,
-      "rsi": 38.65484319810965,
-      "vol_ratio": 0.5606275206783227,
+      "rsi": 38.66701630071689,
+      "vol_ratio": 0.5527447971496575,
       "buy": 0,
       "sell": 5,
       "why_buy": [],
@@ -129,8 +201,8 @@
         "Closed near the day's low"
       ],
       "headlines": [
-        "TATASTEEL Share Price Today - Tata Steel Stock Analysis - Equitypandit",
         "Tata Steel APL Apollo Open Offer: 26% Stake Acquisition at \u20b92,301.40 per Share to Begin on 15 January 2027 - Kotak Neo",
+        "Tata Steel shares fall 1% despite relief in Rs 1,755 crore mining demand case - Moneycontrol.com",
         "Tata Steel (NSEI:TATASTEEL) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
       "news_flag": false
@@ -138,16 +210,16 @@
     {
       "symbol": "COALINDIA",
       "price": 385.8999938964844,
-      "atr": 6.7134419347267515,
+      "atr": 6.712518594413834,
       "chg": -0.847897792148955,
-      "rsi": 42.4972860026412,
-      "vol_ratio": 0.9274318414704309,
+      "rsi": 42.500041471214686,
+      "vol_ratio": 0.9092082631135524,
       "buy": 0,
       "sell": 5,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 42: weak momentum",
+        "RSI 43: weak momentum",
         "Down 0.8% yesterday",
         "Closed near the day's low"
       ],
@@ -162,52 +234,14 @@
       "score": 5,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 42: weak momentum",
+        "RSI 43: weak momentum",
         "Down 0.8% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
-        "Stocks to watch, Nov 27: Coal India, Omnitech Engg, Urban Company, NSE, Ashiana Housing, Exide Industries - Upstox",
-        "Coal India unit Mahanadi Coalfields lists at 2% discount to IPO price - Business Standard",
-        "Coal India fined \u20b910.57 lakh each by BSE and NSE for compliance lapses - scanx.trade"
-      ],
-      "news_flag": true
-    },
-    {
-      "symbol": "RELIANCE",
-      "price": 1278.800048828125,
-      "atr": 29.90745922170074,
-      "chg": -3.4795059805607043,
-      "rsi": 38.015738062646435,
-      "vol_ratio": 1.251359721391419,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "RSI 38: weak momentum",
-        "Volume 1.3x average on a red day",
-        "Down 3.5% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 1278.8,
-      "stop": 1308.71,
-      "target": 1233.94,
-      "qty": 26,
-      "invest": 33249,
-      "max_loss": 778,
-      "profit": 1166,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "RSI 38: weak momentum",
-        "Volume 1.3x average on a red day",
-        "Down 3.5% yesterday",
-        "Closed near the day's low"
-      ],
-      "headlines": [
-        "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
-        "Reliance Shares Slide 4th Day, Market Cap Erodes - Rediff MoneyWiz",
-        "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook"
+        "Coal India Share Price - Live NSE: COALINDIA Stock Price & Chart - Upstox",
+        "Coal India fined \u20b910.57 lakh each by BSE and NSE for compliance lapses - scanx.trade",
+        "Coal India falls 3% post Q2 results but brokerages upbeat on PSU stock - Business Standard"
       ],
       "news_flag": false
     }
