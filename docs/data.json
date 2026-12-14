@@ -1,247 +1,279 @@
 {
-  "date": "Saturday, 12 December 2026",
-  "updated": "00:40 IST",
-  "mood": "positive",
+  "date": "Tuesday, 15 December 2026",
+  "updated": "00:17 IST",
+  "mood": "negative",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25719.45,
-      "chg": -0.94
+      "value": 25921.8,
+      "chg": 0.79
     },
     {
       "name": "Sensex",
-      "value": 83839.77,
-      "chg": -0.8
+      "value": 84605.19,
+      "chg": 0.91
     },
     {
       "name": "India VIX",
-      "value": 14.52,
-      "chg": 0.48
+      "value": 14.85,
+      "chg": 2.27
     },
     {
       "name": "S&P 500",
-      "value": 7091.59,
-      "chg": 0.64
+      "value": 7047.47,
+      "chg": -0.26
     },
     {
       "name": "Nasdaq",
-      "value": 23609.73,
-      "chg": 1.18
+      "value": 23561.78,
+      "chg": -0.11
     },
     {
       "name": "Nikkei",
-      "value": 59814.04,
-      "chg": 0.77
+      "value": 57564.61,
+      "chg": -3.76
     },
     {
       "name": "Crude (WTI)",
-      "value": 77.51,
-      "chg": -5.37
+      "value": 78.05,
+      "chg": 1.1
     },
     {
       "name": "USD/INR",
-      "value": 92.32,
-      "chg": -0.19
+      "value": 92.17,
+      "chg": -0.62
     }
   ],
   "warnings": [
-    "Global markets are strong. Short picks need a higher score today."
+    "Global markets are weak. Buy picks need a higher score today."
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Today: Nifty, Sensex See A Negative Start After Wall Street Rout, Asian Markets plunged - Outlook Money",
-    "Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine",
-    "Stock Market Today Live Updates: Sensex rises 765.42 points to settle at 84,605.19; Nifty above 25,920 - The Times of India",
-    "Why Markets Are Rising Today? Sensex Recovers 1,150 Points From Day's Low, Nifty Above 25,800; Three Reasons Explained - NDTV Profit"
+    "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
+    "Stock Market Today: All You Need To Know Going Into Trade On Dec 14 - NDTV Profit",
+    "Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky",
+    "Stock Market Today: Sensex Falls 300 Points, Nifty Below 25,900 as PSU Bank, IT Stocks Slide - APAC Media"
   ],
   "buys": [
     {
-      "symbol": "BEL",
-      "price": 419.29998779296875,
-      "atr": 9.420745348390323,
-      "chg": 1.8459983873198693,
-      "rsi": 61.33135205152225,
-      "vol_ratio": 1.4505737293822125,
+      "symbol": "BPCL",
+      "price": 305.0,
+      "atr": 7.282786560912796,
+      "chg": 3.1102138562190795,
+      "rsi": 53.48368560834998,
+      "vol_ratio": 2.050797575019776,
       "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 1.8% yesterday",
+        "RSI 53: strong but not overheated",
+        "Volume 2.1x average on a green day",
+        "Up 3.1% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 419.3,
-      "stop": 409.88,
-      "target": 433.43,
-      "qty": 79,
-      "invest": 33125,
-      "max_loss": 744,
-      "profit": 1116,
+      "entry": 305.0,
+      "stop": 297.72,
+      "target": 315.92,
+      "qty": 109,
+      "invest": 33245,
+      "max_loss": 794,
+      "profit": 1191,
       "side": "BUY",
       "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 1.8% yesterday",
+        "RSI 53: strong but not overheated",
+        "Volume 2.1x average on a green day",
+        "Up 3.1% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "BEL Shares Gain After Securing \u20b9755 Crore in Additional Defence Orders Across Major Equipment Segments - Kotak Neo",
-        "Bharat Dynamics Share Price - Live NSE: BDL Stock Price & Chart - Upstox",
-        "Bharat Electronics Ltd (BEL) Share Price Today, Live Chart and News - TechGraph"
+        "BPCL Share Price Today - Bharat Petroleum on NSE/BSE - scanx.trade",
+        "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
+        "BPCL Share Declines Nearly 3% Intraday; State-Run Refiner to Acquire 40% Stake in Tiki Tar and Shell India for Rs 85 Crore - HDFC Sky"
       ],
       "news_flag": false
     },
     {
-      "symbol": "MARUTI",
-      "price": 13659.0,
-      "atr": 307.4482735463296,
-      "chg": 1.1777777777777887,
-      "rsi": 60.669088727374024,
-      "vol_ratio": 0.6198950768836526,
-      "buy": 4,
+      "symbol": "HDFCBANK",
+      "price": 867.6500244140625,
+      "atr": 18.53973342839463,
+      "chg": 1.5983635145272235,
+      "rsi": 65.11337793444869,
+      "vol_ratio": 0.7646275331608783,
+      "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Up 1.2% yesterday"
+        "RSI 65: strong but not overheated",
+        "Up 1.6% yesterday",
+        "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 13659.0,
-      "stop": 13351.55,
-      "target": 14120.17,
-      "qty": 2,
-      "invest": 27318,
-      "max_loss": 615,
-      "profit": 922,
+      "entry": 867.65,
+      "stop": 849.11,
+      "target": 895.46,
+      "qty": 38,
+      "invest": 32971,
+      "max_loss": 705,
+      "profit": 1057,
       "side": "BUY",
-      "score": 4,
+      "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 61: strong but not overheated",
-        "Up 1.2% yesterday"
+        "RSI 65: strong but not overheated",
+        "Up 1.6% yesterday",
+        "Closed near the day's high"
       ],
       "headlines": [
-        "Will Maruti reclaim \u20b915,000-mark in next 3 months? Analyst flags key hurdle - Business Standard",
-        "Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com",
-        "MARUTI Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+        "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "HDFC Bank ESOS RSU Grant December 2026 | NSE:HDFCBANK - Kalkine India"
       ],
-      "news_flag": false
+      "news_flag": true
     },
     {
-      "symbol": "TITAN",
-      "price": 4813.7001953125,
-      "atr": 125.28662001667438,
-      "chg": 1.0050860839325715,
-      "rsi": 56.87897821706918,
-      "vol_ratio": 0.9263485695124772,
-      "buy": 4,
+      "symbol": "ICICIBANK",
+      "price": 1674.0,
+      "atr": 34.673084695931436,
+      "chg": 0.8433734939758963,
+      "rsi": 64.79079533398162,
+      "vol_ratio": 0.5643161240143796,
+      "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 57: strong but not overheated",
-        "Up 1.0% yesterday"
+        "RSI 65: strong but not overheated",
+        "Up 0.8% yesterday",
+        "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 4813.7,
-      "stop": 4688.41,
-      "target": 5001.63,
-      "qty": 6,
-      "invest": 28882,
-      "max_loss": 752,
-      "profit": 1128,
+      "entry": 1674.0,
+      "stop": 1639.33,
+      "target": 1726.01,
+      "qty": 19,
+      "invest": 31806,
+      "max_loss": 659,
+      "profit": 988,
       "side": "BUY",
-      "score": 4,
+      "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 57: strong but not overheated",
-        "Up 1.0% yesterday"
+        "RSI 65: strong but not overheated",
+        "Up 0.8% yesterday",
+        "Closed near the day's high"
       ],
-      "headlines": [
-        "PC Jeweller Share Price Falls Over 8%, Kalyan Jewellers and Titan Slide. Check Reasons Behind the Fall - Kotak Neo",
-        "Titan shares jump 6% to hit 52-wk high as Q4 PAT soars 35% YoY, revenue 46% - Business Standard",
-        "Titan Company Ltd (TITAN) Share Price Today, Live Chart and News - TechGraph"
-      ],
+      "headlines": [],
       "news_flag": false
     }
   ],
   "sells": [
     {
       "symbol": "TATASTEEL",
-      "price": 162.16000366210938,
-      "atr": 4.310357541763552,
-      "chg": -0.9709901300095414,
-      "rsi": 38.66701630071689,
-      "vol_ratio": 0.5527447971496575,
+      "price": 161.3000030517578,
+      "atr": 4.192540233644177,
+      "chg": -0.5303407689503548,
+      "rsi": 37.63176375236733,
+      "vol_ratio": 0.5024076441759663,
+      "buy": 1,
+      "sell": 4,
+      "why_buy": [
+        "Closed near the day's high"
+      ],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 38: weak momentum",
+        "Down 0.5% yesterday"
+      ],
+      "entry": 161.3,
+      "stop": 165.49,
+      "target": 155.01,
+      "qty": 206,
+      "invest": 33228,
+      "max_loss": 864,
+      "profit": 1295,
+      "side": "SELL",
+      "score": 4,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 38: weak momentum",
+        "Down 0.5% yesterday"
+      ],
+      "headlines": [],
+      "news_flag": false
+    },
+    {
+      "symbol": "ADANIENT",
+      "price": 2475.39990234375,
+      "atr": 69.04261630562429,
+      "chg": -1.4844609206415171,
+      "rsi": 29.47305485327186,
+      "vol_ratio": 1.67887436976119,
       "buy": 0,
-      "sell": 5,
+      "sell": 4,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 39: weak momentum",
-        "Down 1.0% yesterday",
-        "Closed near the day's low"
+        "Volume 1.7x average on a red day",
+        "Down 1.5% yesterday"
       ],
-      "entry": 162.16,
-      "stop": 166.47,
-      "target": 155.69,
-      "qty": 205,
-      "invest": 33243,
-      "max_loss": 884,
-      "profit": 1325,
+      "entry": 2475.4,
+      "stop": 2544.44,
+      "target": 2371.84,
+      "qty": 13,
+      "invest": 32180,
+      "max_loss": 898,
+      "profit": 1346,
       "side": "SELL",
-      "score": 5,
+      "score": 4,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 39: weak momentum",
-        "Down 1.0% yesterday",
-        "Closed near the day's low"
+        "Volume 1.7x average on a red day",
+        "Down 1.5% yesterday"
       ],
       "headlines": [
-        "Tata Steel APL Apollo Open Offer: 26% Stake Acquisition at \u20b92,301.40 per Share to Begin on 15 January 2027 - Kotak Neo",
-        "Tata Steel shares fall 1% despite relief in Rs 1,755 crore mining demand case - Moneycontrol.com",
-        "Tata Steel (NSEI:TATASTEEL) Stock Forecast & Analyst Predictions - Simply Wall St"
+        "Adani Enterprises Limited (ADANIENT.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "Adani Enterprises Ltd. Share Price Today - Adani Enterprises Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+        "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView"
       ],
       "news_flag": false
     },
     {
-      "symbol": "COALINDIA",
-      "price": 385.8999938964844,
-      "atr": 6.712518594413834,
-      "chg": -0.847897792148955,
-      "rsi": 42.500041471214686,
-      "vol_ratio": 0.9092082631135524,
+      "symbol": "DRREDDY",
+      "price": 1367.800048828125,
+      "atr": 31.57642402024811,
+      "chg": -3.4721207601887794,
+      "rsi": 47.928486249806625,
+      "vol_ratio": 1.4131761264024958,
       "buy": 0,
-      "sell": 5,
+      "sell": 4,
       "why_buy": [],
       "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 43: weak momentum",
-        "Down 0.8% yesterday",
+        "RSI 48: weak momentum",
+        "Volume 1.4x average on a red day",
+        "Down 3.5% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 385.9,
-      "stop": 392.61,
-      "target": 375.83,
-      "qty": 86,
-      "invest": 33187,
-      "max_loss": 577,
-      "profit": 866,
+      "entry": 1367.8,
+      "stop": 1399.38,
+      "target": 1320.44,
+      "qty": 24,
+      "invest": 32827,
+      "max_loss": 758,
+      "profit": 1137,
       "side": "SELL",
-      "score": 5,
+      "score": 4,
       "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 43: weak momentum",
-        "Down 0.8% yesterday",
+        "RSI 48: weak momentum",
+        "Volume 1.4x average on a red day",
+        "Down 3.5% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
-        "Coal India Share Price - Live NSE: COALINDIA Stock Price & Chart - Upstox",
-        "Coal India fined \u20b910.57 lakh each by BSE and NSE for compliance lapses - scanx.trade",
-        "Coal India falls 3% post Q2 results but brokerages upbeat on PSU stock - Business Standard"
+        "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE - scanx.trade",
+        "Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart - Upstox",
+        "Dr Reddy's Laboratories Ltd (DRREDDY) Share Price Today, Live Chart and News - TechGraph"
       ],
       "news_flag": false
     }
