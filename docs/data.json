@@ -1,281 +1,211 @@
 {
-  "date": "Tuesday, 15 December 2026",
-  "updated": "00:17 IST",
-  "mood": "negative",
+  "date": "Wednesday, 16 December 2026",
+  "updated": "04:18 IST",
+  "mood": "mixed",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25921.8,
-      "chg": 0.79
+      "value": 25931.5,
+      "chg": 0.04
     },
     {
       "name": "Sensex",
-      "value": 84605.19,
-      "chg": 0.91
+      "value": 84602.55,
+      "chg": -0.0
     },
     {
       "name": "India VIX",
-      "value": 14.85,
-      "chg": 2.27
+      "value": 14.97,
+      "chg": 0.81
     },
     {
       "name": "S&P 500",
-      "value": 7047.47,
-      "chg": -0.26
+      "value": 6893.46,
+      "chg": -1.3
     },
     {
       "name": "Nasdaq",
-      "value": 23561.78,
-      "chg": -0.11
+      "value": 23106.43,
+      "chg": -0.87
     },
     {
       "name": "Nikkei",
-      "value": 57564.61,
-      "chg": -3.76
+      "value": 58683.56,
+      "chg": 1.94
     },
     {
       "name": "Crude (WTI)",
-      "value": 78.05,
-      "chg": 1.1
+      "value": 76.12,
+      "chg": -1.81
     },
     {
       "name": "USD/INR",
-      "value": 92.17,
-      "chg": -0.62
+      "value": 91.98,
+      "chg": -0.43
     }
   ],
-  "warnings": [
-    "Global markets are weak. Buy picks need a higher score today."
-  ],
+  "warnings": [],
   "demo": false,
   "market_news": [
-    "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
-    "Stock Market Today: All You Need To Know Going Into Trade On Dec 14 - NDTV Profit",
-    "Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky",
-    "Stock Market Today: Sensex Falls 300 Points, Nifty Below 25,900 as PSU Bank, IT Stocks Slide - APAC Media"
+    "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
+    "Stock Market Close: Sensex ends flat, Nifty at 25,932; realty, pharma indices rise 1% each - Business Standard",
+    "Stock Market Highlights, Sensex Today: Sensex, Nifty Close Flat As India, US Ink Interim Trade Deal - NDTV",
+    "Sensex, Nifty close in red even as India-US sign historic trade deal. Why market bulls are not celebrating - The Economic Times"
   ],
   "buys": [
     {
-      "symbol": "BPCL",
-      "price": 305.0,
-      "atr": 7.282786560912796,
-      "chg": 3.1102138562190795,
-      "rsi": 53.48368560834998,
-      "vol_ratio": 2.050797575019776,
+      "symbol": "SUNPHARMA",
+      "price": 1991.0,
+      "atr": 42.45414199621485,
+      "chg": 3.321224701608716,
+      "rsi": 65.71830322002222,
+      "vol_ratio": 2.4238305298842433,
       "buy": 6,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 53: strong but not overheated",
-        "Volume 2.1x average on a green day",
-        "Up 3.1% yesterday",
+        "RSI 66: strong but not overheated",
+        "Volume 2.4x average on a green day",
+        "Up 3.3% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 305.0,
-      "stop": 297.72,
-      "target": 315.92,
-      "qty": 109,
-      "invest": 33245,
-      "max_loss": 794,
-      "profit": 1191,
+      "entry": 1991.0,
+      "stop": 1948.55,
+      "target": 2054.68,
+      "qty": 16,
+      "invest": 31856,
+      "max_loss": 679,
+      "profit": 1019,
       "side": "BUY",
       "score": 6,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 53: strong but not overheated",
-        "Volume 2.1x average on a green day",
-        "Up 3.1% yesterday",
+        "RSI 66: strong but not overheated",
+        "Volume 2.4x average on a green day",
+        "Up 3.3% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "BPCL Share Price Today - Bharat Petroleum on NSE/BSE - scanx.trade",
-        "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
-        "BPCL Share Declines Nearly 3% Intraday; State-Run Refiner to Acquire 40% Stake in Tiki Tar and Shell India for Rs 85 Crore - HDFC Sky"
+        "SUNPHARMA Share Price Today - Sun Pharmaceutical on NSE/BSE - scanx.trade",
+        "Sun Pharma Share Price Rises After USFDA Approves ILUMYA for Psoriatic Arthritis Treatment - Kotak Neo",
+        "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
       ],
       "news_flag": false
     },
     {
-      "symbol": "HDFCBANK",
-      "price": 867.6500244140625,
-      "atr": 18.53973342839463,
-      "chg": 1.5983635145272235,
-      "rsi": 65.11337793444869,
-      "vol_ratio": 0.7646275331608783,
+      "symbol": "POWERGRID",
+      "price": 268.25,
+      "atr": 6.330513281017957,
+      "chg": 1.0548079352827422,
+      "rsi": 54.49510922517614,
+      "vol_ratio": 0.6717206959144871,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 65: strong but not overheated",
-        "Up 1.6% yesterday",
+        "RSI 54: strong but not overheated",
+        "Up 1.1% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 867.65,
-      "stop": 849.11,
-      "target": 895.46,
-      "qty": 38,
-      "invest": 32971,
-      "max_loss": 705,
-      "profit": 1057,
+      "entry": 268.25,
+      "stop": 261.92,
+      "target": 277.75,
+      "qty": 124,
+      "invest": 33263,
+      "max_loss": 785,
+      "profit": 1177,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 65: strong but not overheated",
-        "Up 1.6% yesterday",
+        "RSI 54: strong but not overheated",
+        "Up 1.1% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-        "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "HDFC Bank ESOS RSU Grant December 2026 | NSE:HDFCBANK - Kalkine India"
+        "Power Grid Corporation of India Ltd. Share Price Live Today - CNBC TV18",
+        "Power Grid Corp shares jump over 2% as board greenlights \u20b9374 crore investment plan for Northern Region upgradation - Upstox",
+        "Power Grid Corporation of India (NSEI:POWERGRID) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
-      "news_flag": true
+      "news_flag": false
     },
     {
-      "symbol": "ICICIBANK",
-      "price": 1674.0,
-      "atr": 34.673084695931436,
-      "chg": 0.8433734939758963,
-      "rsi": 64.79079533398162,
-      "vol_ratio": 0.5643161240143796,
+      "symbol": "M&M",
+      "price": 3525.0,
+      "atr": 85.62412400959626,
+      "chg": 1.2931034482758674,
+      "rsi": 64.80786631414821,
+      "vol_ratio": 0.9590507173189298,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 65: strong but not overheated",
-        "Up 0.8% yesterday",
+        "Up 1.3% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1674.0,
-      "stop": 1639.33,
-      "target": 1726.01,
-      "qty": 19,
-      "invest": 31806,
-      "max_loss": 659,
-      "profit": 988,
+      "entry": 3525.0,
+      "stop": 3439.38,
+      "target": 3653.44,
+      "qty": 9,
+      "invest": 31725,
+      "max_loss": 771,
+      "profit": 1156,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 65: strong but not overheated",
-        "Up 0.8% yesterday",
+        "Up 1.3% yesterday",
         "Closed near the day's high"
       ],
-      "headlines": [],
+      "headlines": [
+        "Mahindra and Mahindra Ltd. - Moneycontrol.com",
+        "M&M jumps 5% even as firm cuts tractor outlook; what's behind the rise? - Business Standard",
+        "M&M Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+      ],
       "news_flag": false
     }
   ],
   "sells": [
     {
       "symbol": "TATASTEEL",
-      "price": 161.3000030517578,
-      "atr": 4.192540233644177,
-      "chg": -0.5303407689503548,
-      "rsi": 37.63176375236733,
-      "vol_ratio": 0.5024076441759663,
-      "buy": 1,
-      "sell": 4,
-      "why_buy": [
-        "Closed near the day's high"
-      ],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 38: weak momentum",
-        "Down 0.5% yesterday"
-      ],
-      "entry": 161.3,
-      "stop": 165.49,
-      "target": 155.01,
-      "qty": 206,
-      "invest": 33228,
-      "max_loss": 864,
-      "profit": 1295,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 38: weak momentum",
-        "Down 0.5% yesterday"
-      ],
-      "headlines": [],
-      "news_flag": false
-    },
-    {
-      "symbol": "ADANIENT",
-      "price": 2475.39990234375,
-      "atr": 69.04261630562429,
-      "chg": -1.4844609206415171,
-      "rsi": 29.47305485327186,
-      "vol_ratio": 1.67887436976119,
+      "price": 161.0,
+      "atr": 4.081644459073053,
+      "chg": -0.18599072912698356,
+      "rsi": 37.261608939076226,
+      "vol_ratio": 0.46856322149463026,
       "buy": 0,
       "sell": 4,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "Volume 1.7x average on a red day",
-        "Down 1.5% yesterday"
+        "RSI 37: weak momentum",
+        "Closed near the day's low"
       ],
-      "entry": 2475.4,
-      "stop": 2544.44,
-      "target": 2371.84,
-      "qty": 13,
-      "invest": 32180,
-      "max_loss": 898,
-      "profit": 1346,
+      "entry": 161.0,
+      "stop": 165.08,
+      "target": 154.88,
+      "qty": 207,
+      "invest": 33327,
+      "max_loss": 845,
+      "profit": 1267,
       "side": "SELL",
       "score": 4,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "Volume 1.7x average on a red day",
-        "Down 1.5% yesterday"
-      ],
-      "headlines": [
-        "Adani Enterprises Limited (ADANIENT.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "Adani Enterprises Ltd. Share Price Today - Adani Enterprises Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "DRREDDY",
-      "price": 1367.800048828125,
-      "atr": 31.57642402024811,
-      "chg": -3.4721207601887794,
-      "rsi": 47.928486249806625,
-      "vol_ratio": 1.4131761264024958,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "RSI 48: weak momentum",
-        "Volume 1.4x average on a red day",
-        "Down 3.5% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 1367.8,
-      "stop": 1399.38,
-      "target": 1320.44,
-      "qty": 24,
-      "invest": 32827,
-      "max_loss": 758,
-      "profit": 1137,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "RSI 48: weak momentum",
-        "Volume 1.4x average on a red day",
-        "Down 3.5% yesterday",
+        "RSI 37: weak momentum",
         "Closed near the day's low"
       ],
       "headlines": [
-        "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE - scanx.trade",
-        "Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart - Upstox",
-        "Dr Reddy's Laboratories Ltd (DRREDDY) Share Price Today, Live Chart and News - TechGraph"
+        "APL Apollo Tubes Falls 22%, Tata Steel Slumps 10% After Business Restructuring - Kotak Neo",
+        "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels - Livemint",
+        "Tata Steel's APL Apollo deal draws investor backlash as shares slide - BusinessLine"
       ],
-      "news_flag": false
+      "news_flag": true
     }
   ],
   "capital": 100000,
