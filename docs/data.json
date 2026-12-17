@@ -1,255 +1,172 @@
 {
-  "date": "Wednesday, 16 December 2026",
-  "updated": "19:33 IST",
-  "mood": "negative",
+  "date": "Thursday, 17 December 2026",
+  "updated": "14:56 IST",
+  "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25666.7,
-      "chg": -0.9
+      "value": 25635.05,
+      "chg": -0.12
     },
     {
       "name": "Sensex",
-      "value": 83528.36,
-      "chg": -1.1
+      "value": 83550.2,
+      "chg": 0.02
     },
     {
       "name": "India VIX",
-      "value": 14.58,
-      "chg": 2.3
+      "value": 14.2,
+      "chg": -2.61
     },
     {
       "name": "S&P 500",
-      "value": 6893.46,
-      "chg": -1.3
+      "value": 6974.08,
+      "chg": 1.17
     },
     {
       "name": "Nasdaq",
-      "value": 23106.43,
-      "chg": -0.87
+      "value": 23448.5,
+      "chg": 1.48
     },
     {
       "name": "Nikkei",
-      "value": 58033.11,
-      "chg": -0.28
+      "value": 59765.96,
+      "chg": 2.99
     },
     {
       "name": "Crude (WTI)",
-      "value": 78.08,
-      "chg": 2.63
+      "value": 79.49,
+      "chg": 1.47
     },
     {
       "name": "USD/INR",
-      "value": 92.08,
-      "chg": -0.11
+      "value": 92.29,
+      "chg": 0.3
     }
   ],
   "warnings": [
-    "Global markets are weak. Buy picks need a higher score today."
+    "Global markets are strong. Short picks need a higher score today."
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
-    "LIVE: US stock market set to open higher; Nasdaq futures up nearly 1% - The Financial Express",
-    "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off - APAC Media",
-    "Sensex Crashes 900 Points, Nifty Falls Below 25,700 - HDFC Sky"
+    "Stock Market Today Live: Sensex, Nifty trim losses on banking support; remain in the red - BusinessLine",
+    "17 December, 2026 Stock Market Updates: Sensex falls 129 points, Nifty below 25,600, Infosys drops 2% - India TV News",
+    "Stock Market Today: Sensex Recovers 600 Points From Day's Low, Nifty 50 Near 25,650; Trent Rises 3%, SBI Gains 2% - NDTV Profit",
+    "Stock Market Today: Sensex, Nifty Fall Amid Rising Crude Oil Prices - ETV Bharat"
   ],
   "buys": [
     {
-      "symbol": "NESTLEIND",
-      "price": 1315.0,
-      "atr": 27.80968042327172,
-      "chg": 2.0328949549387465,
-      "rsi": 55.658270043485935,
-      "vol_ratio": 1.4509389151977556,
-      "buy": 6,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 2.0% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 1315.0,
-      "stop": 1287.19,
-      "target": 1356.71,
-      "qty": 25,
-      "invest": 32875,
-      "max_loss": 695,
-      "profit": 1043,
-      "side": "BUY",
-      "score": 6,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 2.0% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Nestle India Ltd. Share Price Today - Nestle India Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-        "Nestl\u00e9 India NESTLEIND SEBI Demat Physical Shares Notice Dec 2026 - Kalkine India",
-        "Nestle India Ltd (NESTLEIND) Share Price Today, Live Chart and News - TechGraph"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "HDFCBANK",
-      "price": 879.0,
-      "atr": 17.43473526858701,
-      "chg": 0.5490720345393996,
-      "rsi": 67.80349189284138,
-      "vol_ratio": 0.5724532884125254,
+      "symbol": "ICICIBANK",
+      "price": 1655.5,
+      "atr": 32.88200344231643,
+      "chg": 1.3592083823056988,
+      "rsi": 58.389196825089954,
+      "vol_ratio": 0.563606266304925,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 68: strong but not overheated",
-        "Up 0.5% yesterday",
+        "RSI 58: strong but not overheated",
+        "Up 1.4% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 879.0,
-      "stop": 861.57,
-      "target": 905.15,
-      "qty": 37,
-      "invest": 32523,
-      "max_loss": 645,
-      "profit": 968,
+      "entry": 1655.5,
+      "stop": 1622.62,
+      "target": 1704.82,
+      "qty": 20,
+      "invest": 33110,
+      "max_loss": 658,
+      "profit": 986,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 68: strong but not overheated",
-        "Up 0.5% yesterday",
+        "RSI 58: strong but not overheated",
+        "Up 1.4% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "HDFC Bank Market Capitalisation Reclaims \u20b913 Lakh Crore After \u20b92.38 Lakh Crore Addition in 15 Sessions - Kotak Neo",
-        "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy - BusinessLine",
-        "HDFC Bank vaults 30% from Oct low; surpasses Airtel in market cap ranking - Business Standard"
+        "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo",
+        "ICICI Bank extends rally, soars 10% in 4 days; market cap nears \u20b911 trn - Business Standard",
+        "MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here\u2019s what charts show - Upstox"
+      ],
+      "news_flag": true
+    },
+    {
+      "symbol": "HDFCBANK",
+      "price": 875.0999755859375,
+      "atr": 17.68965255777323,
+      "chg": -0.44368878430744996,
+      "rsi": 65.62597149928041,
+      "vol_ratio": 0.5775753467986301,
+      "buy": 4,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 66: strong but not overheated",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 875.1,
+      "stop": 857.41,
+      "target": 901.63,
+      "qty": 38,
+      "invest": 33254,
+      "max_loss": 672,
+      "profit": 1008,
+      "side": "BUY",
+      "score": 4,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 66: strong but not overheated",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
+        "HDFC Bank vaults 30% from Oct low; surpasses Airtel in market cap ranking - Business Standard",
+        "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy - BusinessLine"
       ],
       "news_flag": true
     },
     {
       "symbol": "LT",
-      "price": 4290.0,
-      "atr": 73.95941257749553,
-      "chg": 0.6805914104670352,
-      "rsi": 67.40096199355284,
-      "vol_ratio": 2.2167417301035575,
-      "buy": 5,
-      "sell": 1,
+      "price": 4288.0,
+      "atr": 72.81808098894864,
+      "chg": -0.04662004662004948,
+      "rsi": 67.12202569740614,
+      "vol_ratio": 0.7324262528891526,
+      "buy": 4,
+      "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 67: strong but not overheated",
-        "Volume 2.2x average on a green day",
-        "Up 0.7% yesterday"
+        "Closed near the day's high"
       ],
-      "why_sell": [
-        "Closed near the day's low"
-      ],
-      "entry": 4290.0,
-      "stop": 4216.04,
-      "target": 4400.94,
+      "why_sell": [],
+      "entry": 4288.0,
+      "stop": 4215.18,
+      "target": 4397.23,
       "qty": 7,
-      "invest": 30030,
-      "max_loss": 518,
-      "profit": 777,
+      "invest": 30016,
+      "max_loss": 510,
+      "profit": 765,
       "side": "BUY",
-      "score": 5,
+      "score": 4,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 67: strong but not overheated",
-        "Volume 2.2x average on a green day",
-        "Up 0.7% yesterday"
+        "Closed near the day's high"
       ],
       "headlines": [
-        "DEEPAK FERTILISERS & PETROCHEMICALS CORPORATION LT Share Price - Equitymaster",
-        "BPCL Share Price - Upstox",
-        "LT Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "Larsen & Toubro Share Price - Live NSE: LT Stock Price & Chart - Upstox",
+        "LT Share Price Today - Larsen & Toubro on NSE/BSE - scanx.trade",
+        "DEEPAK FERTILISERS & PETROCHEMICALS CORPORATION LT Share Price - Equitymaster"
       ],
       "news_flag": false
     }
   ],
-  "sells": [
-    {
-      "symbol": "COALINDIA",
-      "price": 382.20001220703125,
-      "atr": 6.410350102847291,
-      "chg": -0.7143784680596399,
-      "rsi": 39.56416923209917,
-      "vol_ratio": 0.7765326866339537,
-      "buy": 0,
-      "sell": 5,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 40: weak momentum",
-        "Down 0.7% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 382.2,
-      "stop": 388.61,
-      "target": 372.58,
-      "qty": 87,
-      "invest": 33251,
-      "max_loss": 558,
-      "profit": 837,
-      "side": "SELL",
-      "score": 5,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 40: weak momentum",
-        "Down 0.7% yesterday",
-        "Closed near the day's low"
-      ],
-      "headlines": [
-        "Stocks to watch, Nov 27: Coal India, Omnitech Engg, Urban Company, NSE, Ashiana Housing, Exide Industries - Upstox",
-        "Coal India falls 3% post Q2 results but brokerages upbeat on PSU stock - Business Standard",
-        "Mahanadi Coalfield shares to list tomorrow; analysts recommend trading strategy for Coal India unit - Moneycontrol.com"
-      ],
-      "news_flag": true
-    },
-    {
-      "symbol": "ADANIENT",
-      "price": 2423.89990234375,
-      "atr": 66.37047818669168,
-      "chg": -0.850822155829567,
-      "rsi": 25.49097978606629,
-      "vol_ratio": 0.7848287721291389,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "Down 0.9% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 2423.9,
-      "stop": 2490.27,
-      "target": 2324.34,
-      "qty": 13,
-      "invest": 31511,
-      "max_loss": 863,
-      "profit": 1294,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "Down 0.9% yesterday",
-        "Closed near the day's low"
-      ],
-      "headlines": [
-        "Weekly Recap: NSE:ADANIENT share fall and \u20b92 lakh crore plan - TradingView",
-        "Adani Enterprises (NSEI:ADANIENT) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "Adani Group stocks decline: Adani Enterprises down nearly 10%, Adani Ports slips over 6%; key developments - Upstox"
-      ],
-      "news_flag": false
-    }
-  ],
+  "sells": [],
   "capital": 100000,
   "loss_limit": 2000
 }
