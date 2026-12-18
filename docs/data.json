@@ -1,47 +1,47 @@
 {
-  "date": "Thursday, 17 December 2026",
-  "updated": "14:56 IST",
+  "date": "Friday, 18 December 2026",
+  "updated": "14:47 IST",
   "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25635.05,
-      "chg": -0.12
+      "value": 25779.1,
+      "chg": 0.46
     },
     {
       "name": "Sensex",
-      "value": 83550.2,
-      "chg": 0.02
+      "value": 83906.12,
+      "chg": 0.38
     },
     {
       "name": "India VIX",
-      "value": 14.2,
-      "chg": -2.61
+      "value": 13.55,
+      "chg": -4.34
     },
     {
       "name": "S&P 500",
-      "value": 6974.08,
-      "chg": 1.17
+      "value": 7196.6,
+      "chg": 3.19
     },
     {
       "name": "Nasdaq",
-      "value": 23448.5,
-      "chg": 1.48
+      "value": 24420.18,
+      "chg": 4.14
     },
     {
       "name": "Nikkei",
-      "value": 59765.96,
-      "chg": 2.99
+      "value": 60482.35,
+      "chg": 1.2
     },
     {
       "name": "Crude (WTI)",
-      "value": 79.49,
-      "chg": 1.47
+      "value": 79.94,
+      "chg": -1.93
     },
     {
       "name": "USD/INR",
-      "value": 92.29,
-      "chg": 0.3
+      "value": 92.46,
+      "chg": 0.39
     }
   ],
   "warnings": [
@@ -49,119 +49,123 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock Market Today Live: Sensex, Nifty trim losses on banking support; remain in the red - BusinessLine",
-    "17 December, 2026 Stock Market Updates: Sensex falls 129 points, Nifty below 25,600, Infosys drops 2% - India TV News",
-    "Stock Market Today: Sensex Recovers 600 Points From Day's Low, Nifty 50 Near 25,650; Trent Rises 3%, SBI Gains 2% - NDTV Profit",
-    "Stock Market Today: Sensex, Nifty Fall Amid Rising Crude Oil Prices - ETV Bharat"
+    "Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma - Business Standard",
+    "Stock Market Today Live: Sensex up 300 pts, Nifty near 25,790; BSE shares jump 8% - BusinessLine",
+    "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat As Traders Assess High Energy Prices - NDTV",
+    "Sensex Today | Stock Market LIVE Updates: Nifty rises 120 points; Bank of India shares trade 3.6% higher - CNBC TV18"
   ],
   "buys": [
     {
-      "symbol": "ICICIBANK",
-      "price": 1655.5,
-      "atr": 32.88200344231643,
-      "chg": 1.3592083823056988,
-      "rsi": 58.389196825089954,
-      "vol_ratio": 0.563606266304925,
+      "symbol": "KOTAKBANK",
+      "price": 525.3499755859375,
+      "atr": 11.201496493085791,
+      "chg": 1.2430045998086392,
+      "rsi": 63.52409806696899,
+      "vol_ratio": 0.603436799929228,
+      "buy": 5,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 64: strong but not overheated",
+        "Up 1.2% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 525.35,
+      "stop": 514.15,
+      "target": 542.15,
+      "qty": 63,
+      "invest": 33097,
+      "max_loss": 706,
+      "profit": 1059,
+      "side": "BUY",
+      "score": 5,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 64: strong but not overheated",
+        "Up 1.2% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "Kotak Mahindra Bank stock jumps 2%, among top Nifty gainers after Q2 results; JPMorgan raises target price - Moneycontrol.com",
+        "Weekly Recap: Top-five banking pick and mutual fund stake reduction - TradingView",
+        "Kotak Mahindra Bank shares jump 4% as Q2 net advances rise 25% YoY, deposits up 23% - The Economic Times"
+      ],
+      "news_flag": true
+    },
+    {
+      "symbol": "NESTLEIND",
+      "price": 1326.4000244140625,
+      "atr": 28.06117121697816,
+      "chg": 1.874041813676075,
+      "rsi": 57.64767538767058,
+      "vol_ratio": 0.76655198483715,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 58: strong but not overheated",
-        "Up 1.4% yesterday",
+        "Up 1.9% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1655.5,
-      "stop": 1622.62,
-      "target": 1704.82,
-      "qty": 20,
-      "invest": 33110,
-      "max_loss": 658,
-      "profit": 986,
+      "entry": 1326.4,
+      "stop": 1298.34,
+      "target": 1368.49,
+      "qty": 25,
+      "invest": 33160,
+      "max_loss": 702,
+      "profit": 1052,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
         "RSI 58: strong but not overheated",
-        "Up 1.4% yesterday",
+        "Up 1.9% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo",
-        "ICICI Bank extends rally, soars 10% in 4 days; market cap nears \u20b911 trn - Business Standard",
-        "MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here\u2019s what charts show - Upstox"
+        "Nestl\u00e9 India NESTLEIND SEBI Demat Physical Shares Notice Dec 2026 - Kalkine India",
+        "Nestle India Ltd (NESTLEIND) Share Price Today, Live Chart and News - TechGraph",
+        "Nestl\u00e9 India (NSE:NESTLEIND) Issues SEBI Physical Share Dematerialisation Notice: What Investors Need to Know - Kalkine Media"
       ],
-      "news_flag": true
+      "news_flag": false
     },
     {
-      "symbol": "HDFCBANK",
-      "price": 875.0999755859375,
-      "atr": 17.68965255777323,
-      "chg": -0.44368878430744996,
-      "rsi": 65.62597149928041,
-      "vol_ratio": 0.5775753467986301,
-      "buy": 4,
+      "symbol": "BAJAJFINSV",
+      "price": 1866.4000244140625,
+      "atr": 44.18690723950158,
+      "chg": 0.614556572186653,
+      "rsi": 54.07834929214025,
+      "vol_ratio": 0.2159496641762238,
+      "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 66: strong but not overheated",
+        "RSI 54: strong but not overheated",
+        "Up 0.6% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 875.1,
-      "stop": 857.41,
-      "target": 901.63,
-      "qty": 38,
-      "invest": 33254,
-      "max_loss": 672,
-      "profit": 1008,
+      "entry": 1866.4,
+      "stop": 1822.21,
+      "target": 1932.68,
+      "qty": 17,
+      "invest": 31729,
+      "max_loss": 751,
+      "profit": 1127,
       "side": "BUY",
-      "score": 4,
+      "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 66: strong but not overheated",
+        "RSI 54: strong but not overheated",
+        "Up 0.6% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
-        "HDFC Bank vaults 30% from Oct low; surpasses Airtel in market cap ranking - Business Standard",
-        "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy - BusinessLine"
-      ],
-      "news_flag": true
-    },
-    {
-      "symbol": "LT",
-      "price": 4288.0,
-      "atr": 72.81808098894864,
-      "chg": -0.04662004662004948,
-      "rsi": 67.12202569740614,
-      "vol_ratio": 0.7324262528891526,
-      "buy": 4,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 67: strong but not overheated",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 4288.0,
-      "stop": 4215.18,
-      "target": 4397.23,
-      "qty": 7,
-      "invest": 30016,
-      "max_loss": 510,
-      "profit": 765,
-      "side": "BUY",
-      "score": 4,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 67: strong but not overheated",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Larsen & Toubro Share Price - Live NSE: LT Stock Price & Chart - Upstox",
-        "LT Share Price Today - Larsen & Toubro on NSE/BSE - scanx.trade",
-        "DEEPAK FERTILISERS & PETROCHEMICALS CORPORATION LT Share Price - Equitymaster"
+        "Bajaj Finserv (NSEI:BAJAJFINSV) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Bajaj Finserv Ltd (BAJAJFINSV) Share Price Today, Live Chart and News - TechGraph",
+        "BAJAJFINSV Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
       ],
       "news_flag": false
     }
