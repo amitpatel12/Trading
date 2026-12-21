@@ -1,47 +1,47 @@
 {
-  "date": "Friday, 18 December 2026",
-  "updated": "14:47 IST",
+  "date": "Monday, 21 December 2026",
+  "updated": "15:45 IST",
   "mood": "positive",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25779.1,
-      "chg": 0.46
+      "value": 25562.55,
+      "chg": -0.65
     },
     {
       "name": "Sensex",
-      "value": 83906.12,
-      "chg": 0.38
+      "value": 83140.08,
+      "chg": -0.61
     },
     {
       "name": "India VIX",
-      "value": 13.55,
-      "chg": -4.34
+      "value": 13.65,
+      "chg": 1.92
     },
     {
       "name": "S&P 500",
-      "value": 7196.6,
-      "chg": 3.19
+      "value": 7301.33,
+      "chg": 1.46
     },
     {
       "name": "Nasdaq",
-      "value": 24420.18,
-      "chg": 4.14
+      "value": 24888.18,
+      "chg": 1.92
     },
     {
       "name": "Nikkei",
-      "value": 60482.35,
-      "chg": 1.2
+      "value": 61438.76,
+      "chg": 1.58
     },
     {
       "name": "Crude (WTI)",
-      "value": 79.94,
-      "chg": -1.93
+      "value": 80.45,
+      "chg": -0.98
     },
     {
       "name": "USD/INR",
-      "value": 92.46,
-      "chg": 0.39
+      "value": 92.36,
+      "chg": 0.07
     }
   ],
   "warnings": [
@@ -49,128 +49,165 @@
   ],
   "demo": false,
   "market_news": [
-    "Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma - Business Standard",
-    "Stock Market Today Live: Sensex up 300 pts, Nifty near 25,790; BSE shares jump 8% - BusinessLine",
-    "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat As Traders Assess High Energy Prices - NDTV",
-    "Sensex Today | Stock Market LIVE Updates: Nifty rises 120 points; Bank of India shares trade 3.6% higher - CNBC TV18"
+    "Stock Market Today Live Dec 21: Sensex drops 400 pts, Nifty below 25,500; Adani Enterprises, Dr Reddy's lead losers - BusinessLine",
+    "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "World Stock Market Today \u2013 Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall - Kotak Neo",
+    "Stock Market Today Live: Sensex Falls Over 400 Points, Nifty 50 Slips Below 25,600; Dr. Reddy's, Cipla Drag - NDTV Profit"
   ],
   "buys": [
     {
-      "symbol": "KOTAKBANK",
-      "price": 525.3499755859375,
-      "atr": 11.201496493085791,
-      "chg": 1.2430045998086392,
-      "rsi": 63.52409806696899,
-      "vol_ratio": 0.603436799929228,
+      "symbol": "TITAN",
+      "price": 4742.0,
+      "atr": 116.71609764417951,
+      "chg": 1.7029104079430368,
+      "rsi": 51.95609738008317,
+      "vol_ratio": 1.1534617231376794,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 64: strong but not overheated",
-        "Up 1.2% yesterday",
+        "RSI 52: strong but not overheated",
+        "Up 1.7% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 525.35,
-      "stop": 514.15,
-      "target": 542.15,
-      "qty": 63,
-      "invest": 33097,
-      "max_loss": 706,
-      "profit": 1059,
+      "entry": 4742.0,
+      "stop": 4625.28,
+      "target": 4917.07,
+      "qty": 7,
+      "invest": 33194,
+      "max_loss": 817,
+      "profit": 1226,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 64: strong but not overheated",
-        "Up 1.2% yesterday",
+        "RSI 52: strong but not overheated",
+        "Up 1.7% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Kotak Mahindra Bank stock jumps 2%, among top Nifty gainers after Q2 results; JPMorgan raises target price - Moneycontrol.com",
-        "Weekly Recap: Top-five banking pick and mutual fund stake reduction - TradingView",
-        "Kotak Mahindra Bank shares jump 4% as Q2 net advances rise 25% YoY, deposits up 23% - The Economic Times"
-      ],
-      "news_flag": true
-    },
-    {
-      "symbol": "NESTLEIND",
-      "price": 1326.4000244140625,
-      "atr": 28.06117121697816,
-      "chg": 1.874041813676075,
-      "rsi": 57.64767538767058,
-      "vol_ratio": 0.76655198483715,
-      "buy": 5,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 58: strong but not overheated",
-        "Up 1.9% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 1326.4,
-      "stop": 1298.34,
-      "target": 1368.49,
-      "qty": 25,
-      "invest": 33160,
-      "max_loss": 702,
-      "profit": 1052,
-      "side": "BUY",
-      "score": 5,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 58: strong but not overheated",
-        "Up 1.9% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Nestl\u00e9 India NESTLEIND SEBI Demat Physical Shares Notice Dec 2026 - Kalkine India",
-        "Nestle India Ltd (NESTLEIND) Share Price Today, Live Chart and News - TechGraph",
-        "Nestl\u00e9 India (NSE:NESTLEIND) Issues SEBI Physical Share Dematerialisation Notice: What Investors Need to Know - Kalkine Media"
+        "Titan (NSEI:TITAN) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Titan Share Price Falls 4% As Q2 FY27 Jewellery Growth Misses Expectations - Kotak Neo",
+        "Titan shares gain 2% after Q2 results; brokerages remain largely bullish - Business Standard"
       ],
       "news_flag": false
     },
     {
-      "symbol": "BAJAJFINSV",
-      "price": 1866.4000244140625,
-      "atr": 44.18690723950158,
-      "chg": 0.614556572186653,
-      "rsi": 54.07834929214025,
-      "vol_ratio": 0.2159496641762238,
+      "symbol": "M&M",
+      "price": 3484.60009765625,
+      "atr": 78.19758221365592,
+      "chg": 0.6528046694468603,
+      "rsi": 59.40072462700111,
+      "vol_ratio": 0.5446647383137633,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 54: strong but not overheated",
-        "Up 0.6% yesterday",
+        "RSI 59: strong but not overheated",
+        "Up 0.7% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1866.4,
-      "stop": 1822.21,
-      "target": 1932.68,
-      "qty": 17,
-      "invest": 31729,
-      "max_loss": 751,
-      "profit": 1127,
+      "entry": 3484.6,
+      "stop": 3406.4,
+      "target": 3601.9,
+      "qty": 9,
+      "invest": 31361,
+      "max_loss": 704,
+      "profit": 1056,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 54: strong but not overheated",
-        "Up 0.6% yesterday",
+        "RSI 59: strong but not overheated",
+        "Up 0.7% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Bajaj Finserv (NSEI:BAJAJFINSV) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "Bajaj Finserv Ltd (BAJAJFINSV) Share Price Today, Live Chart and News - TechGraph",
-        "BAJAJFINSV Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "Mahindra & Mahindra Share Price - Live NSE: M&M Stock Price & Chart - Upstox",
+        "M&MFIN Share Price Today - M&M Financial Services on NSE/BSE - scanx.trade",
+        "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint - Business Standard"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "POWERGRID",
+      "price": 266.70001220703125,
+      "atr": 5.688601283615624,
+      "chg": 0.11261948852125947,
+      "rsi": 52.79144661403536,
+      "vol_ratio": 0.404591658944888,
+      "buy": 4,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 53: strong but not overheated",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 266.7,
+      "stop": 261.01,
+      "target": 275.23,
+      "qty": 124,
+      "invest": 33071,
+      "max_loss": 705,
+      "profit": 1058,
+      "side": "BUY",
+      "score": 4,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 53: strong but not overheated",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart - Upstox",
+        "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "Power Grid fined \u20b915.05 lakh by BSE and NSE over board norms - scanx.trade"
       ],
       "news_flag": false
     }
   ],
-  "sells": [],
+  "sells": [
+    {
+      "symbol": "TATASTEEL",
+      "price": 160.91000366210938,
+      "atr": 3.660668042525367,
+      "chg": -1.3064215601906515,
+      "rsi": 39.33950547320684,
+      "vol_ratio": 0.3700513516099559,
+      "buy": 0,
+      "sell": 5,
+      "why_buy": [],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 39: weak momentum",
+        "Down 1.3% yesterday",
+        "Closed near the day's low"
+      ],
+      "entry": 160.91,
+      "stop": 164.57,
+      "target": 155.42,
+      "qty": 207,
+      "invest": 33308,
+      "max_loss": 758,
+      "profit": 1137,
+      "side": "SELL",
+      "score": 5,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 39: weak momentum",
+        "Down 1.3% yesterday",
+        "Closed near the day's low"
+      ],
+      "headlines": [
+        "Tata Steel Share Price - Live NSE: TATASTEEL Stock Price & Chart - Upstox",
+        "APL Apollo Tubes Share Price Jumps 6% After Tata Steel Scraps Proposed \u20b928,000 Crore Asset Sale - Kotak Neo",
+        "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels - Livemint"
+      ],
+      "news_flag": false
+    }
+  ],
   "capital": 100000,
   "loss_limit": 2000
 }
