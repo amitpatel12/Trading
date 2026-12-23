@@ -1,22 +1,22 @@
 {
-  "date": "Tuesday, 22 December 2026",
-  "updated": "15:26 IST",
+  "date": "Wednesday, 23 December 2026",
+  "updated": "15:12 IST",
   "mood": "mixed",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25429.85,
-      "chg": -0.52
+      "value": 25436.35,
+      "chg": -0.49
     },
     {
       "name": "Sensex",
-      "value": 82726.77,
-      "chg": -0.66
+      "value": 82829.72,
+      "chg": -0.54
     },
     {
       "name": "India VIX",
-      "value": 13.38,
-      "chg": -1.8
+      "value": 13.09,
+      "chg": -3.91
     },
     {
       "name": "S&P 500",
@@ -30,250 +30,248 @@
     },
     {
       "name": "Nikkei",
-      "value": 61013.6,
-      "chg": -0.69
+      "value": 60196.63,
+      "chg": -2.02
     },
     {
       "name": "Crude (WTI)",
-      "value": 82.44,
-      "chg": 0.61
+      "value": 81.95,
+      "chg": -2.83
     },
     {
       "name": "USD/INR",
-      "value": 92.78,
-      "chg": 0.51
+      "value": 92.8,
+      "chg": 0.46
     }
   ],
   "warnings": [],
   "demo": false,
   "market_news": [
-    "Stock Market Today Live, Dec 22: Sensex down 781 points as Banking, IT stocks slide - BusinessLine",
-    "Sensex Today | Stock Market Live: Sensex recovers 600 pts, Nifty back above 25,400; SBI Life, Asian Paints, Shriram Finance top losers - Moneycontrol.com",
-    "5 reasons why the market is falling today: Sensex plunges 1,000 points - The Financial Express",
-    "Stock Market Update 22 December 2026: Sensex Fell Over 400 Pts; Nifty 50 Drops Close to 25,450 in Early Trading - Kotak Neo"
+    "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens - BusinessLine",
+    "Sensex turns green after rising 500 pts from day\u2019s low, Nifty reclaims 25,450: 3 key reasons behind... - Moneycontrol.com",
+    "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading - Kotak Neo",
+    "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit"
   ],
   "buys": [
     {
       "symbol": "TITAN",
-      "price": 4800.2001953125,
-      "atr": 114.52924050218455,
-      "chg": 1.2273343591838959,
-      "rsi": 55.59770217024443,
-      "vol_ratio": 1.1157060467087723,
+      "price": 4846.7998046875,
+      "atr": 112.47570995863197,
+      "chg": 0.974995930989575,
+      "rsi": 58.33065716172893,
+      "vol_ratio": 0.8636043490879232,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Up 1.2% yesterday",
+        "RSI 58: strong but not overheated",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 4800.2,
-      "stop": 4685.67,
-      "target": 4971.99,
+      "entry": 4846.8,
+      "stop": 4734.32,
+      "target": 5015.51,
       "qty": 6,
-      "invest": 28801,
-      "max_loss": 687,
-      "profit": 1031,
+      "invest": 29081,
+      "max_loss": 675,
+      "profit": 1012,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Up 1.2% yesterday",
+        "RSI 58: strong but not overheated",
+        "Up 1.0% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
         "Titan Company Share Price - Upstox",
-        "Titan (NSEI:TITAN) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "Titan Share Price Falls 4% As Q2 FY27 Jewellery Growth Misses Expectations - Kotak Neo"
+        "Titan Share Price Falls 4% As Q2 FY27 Jewellery Growth Misses Expectations - Kotak Neo",
+        "Titan (NSEI:TITAN) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
       "news_flag": false
     },
     {
-      "symbol": "POWERGRID",
-      "price": 268.6000061035156,
-      "atr": 5.58941460800952,
-      "chg": 0.7124086274917341,
-      "rsi": 54.91355534091129,
-      "vol_ratio": 0.4875121626927918,
+      "symbol": "CIPLA",
+      "price": 1555.9000244140625,
+      "atr": 35.757674643455026,
+      "chg": 2.808246287458238,
+      "rsi": 63.74578100269438,
+      "vol_ratio": 1.0397629015951482,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 55: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 64: strong but not overheated",
+        "Up 2.8% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 268.6,
-      "stop": 263.01,
-      "target": 276.98,
-      "qty": 124,
-      "invest": 33306,
-      "max_loss": 693,
-      "profit": 1040,
+      "entry": 1555.9,
+      "stop": 1520.14,
+      "target": 1609.54,
+      "qty": 21,
+      "invest": 32674,
+      "max_loss": 751,
+      "profit": 1126,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 55: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 64: strong but not overheated",
+        "Up 2.8% yesterday",
         "Closed near the day's high"
       ],
-      "headlines": [
-        "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "Power Grid Corporation NSE:POWERGRID Trading Window Closure - Kalkine India",
-        "Power Grid Corp shares decline 3.5% as board approves \u20b945,000 crore fundraising plan; stock gained 3% in a month - Upstox"
-      ],
+      "headlines": [],
       "news_flag": false
     },
     {
-      "symbol": "HINDALCO",
-      "price": 924.6500244140625,
-      "atr": 20.180401353254453,
-      "chg": 0.5054374363111513,
-      "rsi": 51.57418675175153,
-      "vol_ratio": 0.5811993686079002,
-      "buy": 5,
+      "symbol": "INDUSINDBK",
+      "price": 990.9000244140625,
+      "atr": 28.545136615836793,
+      "chg": 0.005051100505437667,
+      "rsi": 58.19765646106728,
+      "vol_ratio": 0.36883981623165646,
+      "buy": 4,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 52: strong but not overheated",
-        "Up 0.5% yesterday",
+        "RSI 58: strong but not overheated",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 924.65,
-      "stop": 904.47,
-      "target": 954.92,
-      "qty": 36,
-      "invest": 33287,
-      "max_loss": 726,
-      "profit": 1090,
+      "entry": 990.9,
+      "stop": 962.35,
+      "target": 1033.72,
+      "qty": 33,
+      "invest": 32700,
+      "max_loss": 942,
+      "profit": 1413,
       "side": "BUY",
-      "score": 5,
+      "score": 4,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 52: strong but not overheated",
-        "Up 0.5% yesterday",
+        "RSI 58: strong but not overheated",
         "Closed near the day's high"
       ],
       "headlines": [
-        "Hindalco Industries Share Price - Upstox",
-        "Hindalco Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "Hindalco Industries (NSEI:HINDALCO) Stock Forecast & Analyst Predictions - Simply Wall St"
+        "INDUSINDBK Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+        "IndusInd Bank INDUSINDBK: Priyanka Sinha Director Vote Result - Kalkine India",
+        "INDUSINDBK Futures \u2013 Live Price Quote, Chart, OI & Performance - Kotak Neo"
       ],
-      "news_flag": false
+      "news_flag": true
     }
   ],
   "sells": [
     {
-      "symbol": "ONGC",
-      "price": 215.57000732421875,
-      "atr": 3.122660139915226,
-      "chg": -0.5994318357716022,
-      "rsi": 38.93981138992902,
-      "vol_ratio": 0.47418924575929683,
+      "symbol": "COALINDIA",
+      "price": 381.1000061035156,
+      "atr": 6.144314851380984,
+      "chg": -1.8668726370684063,
+      "rsi": 40.0654418896135,
+      "vol_ratio": 1.113595625247518,
       "buy": 0,
-      "sell": 4,
+      "sell": 5,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 39: weak momentum",
-        "Down 0.6% yesterday"
+        "RSI 40: weak momentum",
+        "Down 1.9% yesterday",
+        "Closed near the day's low"
       ],
-      "entry": 215.57,
-      "stop": 218.69,
-      "target": 210.89,
-      "qty": 154,
-      "invest": 33198,
-      "max_loss": 481,
-      "profit": 721,
+      "entry": 381.1,
+      "stop": 387.24,
+      "target": 371.88,
+      "qty": 87,
+      "invest": 33156,
+      "max_loss": 535,
+      "profit": 802,
       "side": "SELL",
-      "score": 4,
+      "score": 5,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 39: weak momentum",
-        "Down 0.6% yesterday"
+        "RSI 40: weak momentum",
+        "Down 1.9% yesterday",
+        "Closed near the day's low"
       ],
       "headlines": [
-        "Oil & Natural Gas Corpn Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "Jindal Drilling Share Price Surges Up to 16% After Securing Two Offshore Drilling Contracts From ONGC - Kotak Neo",
-        "ONGC Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "Coal India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "Coal India falls 3% post Q2 results but brokerages upbeat on PSU stock - Business Standard",
+        "Coal India Shares Slip After Q2 Earnings; EBITDA Climbs 28% To \u20b911,447 Crore, Margin Expands - Kotak Neo"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "BPCL",
+      "price": 292.8999938964844,
+      "atr": 6.8904107634592915,
+      "chg": -1.0640074400838029,
+      "rsi": 42.67288142482508,
+      "vol_ratio": 0.687875416278155,
+      "buy": 0,
+      "sell": 5,
+      "why_buy": [],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 43: weak momentum",
+        "Down 1.1% yesterday",
+        "Closed near the day's low"
+      ],
+      "entry": 292.9,
+      "stop": 299.79,
+      "target": 282.56,
+      "qty": 113,
+      "invest": 33098,
+      "max_loss": 779,
+      "profit": 1168,
+      "side": "SELL",
+      "score": 5,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 43: weak momentum",
+        "Down 1.1% yesterday",
+        "Closed near the day's low"
+      ],
+      "headlines": [
+        "BPCL Share Price Today - Bharat Petroleum on NSE/BSE - scanx.trade",
+        "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
+        "BPCL Share Price Extends Losses as Company Confirms Saudi Aramco Talks for Andhra Pradesh Refinery - Kotak Neo"
       ],
       "news_flag": false
     },
     {
       "symbol": "TATASTEEL",
-      "price": 160.0500030517578,
-      "atr": 3.5577632695380643,
-      "chg": -0.5344606244354178,
-      "rsi": 38.02245661987787,
-      "vol_ratio": 0.37925562868701707,
+      "price": 159.36000061035156,
+      "atr": 3.405348741226884,
+      "chg": -0.1503793759308536,
+      "rsi": 37.00597622019026,
+      "vol_ratio": 0.2944737593761139,
       "buy": 0,
       "sell": 4,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 38: weak momentum",
-        "Down 0.5% yesterday"
+        "RSI 37: weak momentum",
+        "Closed near the day's low"
       ],
-      "entry": 160.05,
-      "stop": 163.61,
-      "target": 154.71,
-      "qty": 208,
-      "invest": 33290,
-      "max_loss": 740,
-      "profit": 1110,
+      "entry": 159.36,
+      "stop": 162.77,
+      "target": 154.25,
+      "qty": 209,
+      "invest": 33306,
+      "max_loss": 712,
+      "profit": 1068,
       "side": "SELL",
       "score": 4,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 38: weak momentum",
-        "Down 0.5% yesterday"
+        "RSI 37: weak momentum",
+        "Closed near the day's low"
       ],
       "headlines": [
-        "Tata Steel Share Price - Live NSE: TATASTEEL Stock Price & Chart - Upstox",
-        "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition - Kotak Neo",
-        "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels - Livemint"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "price": 864.9000244140625,
-      "atr": 26.92047665324644,
-      "chg": -2.1495643709926515,
-      "rsi": 35.78085003357016,
-      "vol_ratio": 0.6406705225775201,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 36: weak momentum",
-        "Down 2.1% yesterday"
-      ],
-      "entry": 864.9,
-      "stop": 891.82,
-      "target": 824.52,
-      "qty": 37,
-      "invest": 32001,
-      "max_loss": 996,
-      "profit": 1494,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 36: weak momentum",
-        "Down 2.1% yesterday"
-      ],
-      "headlines": [
-        "Shriram Finance SHRIRAMFIN Reg 74(5) Demat Certificate December 2026 - Kalkine India",
-        "SHRIRAMFIN Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
-        "Shriram Finance (NSE:SHRIRAMFIN) ESOP Allotment: Key Details and Investor Implications - Kalkine Media"
+        "APL Apollo Tubes Share Price Jumps 6% After Tata Steel Scraps Proposed \u20b928,000 Crore Asset Sale - Kotak Neo",
+        "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels - Livemint",
+        "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard"
       ],
       "news_flag": false
     }
