@@ -1,67 +1,65 @@
 {
-  "date": "Thursday, 24 December 2026",
-  "updated": "15:27 IST",
-  "mood": "positive",
+  "date": "Friday, 25 December 2026",
+  "updated": "15:30 IST",
+  "mood": "mixed",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25266.2,
-      "chg": -1.02
+      "value": 25280.4,
+      "chg": -0.96
     },
     {
       "name": "Sensex",
-      "value": 82131.16,
-      "chg": -1.01
+      "value": 82179.2,
+      "chg": -0.95
     },
     {
       "name": "India VIX",
-      "value": 12.69,
-      "chg": -2.89
+      "value": 12.66,
+      "chg": -3.14
     },
     {
       "name": "S&P 500",
-      "value": 7378.44,
-      "chg": 0.82
+      "value": 7430.93,
+      "chg": 0.71
     },
     {
       "name": "Nasdaq",
-      "value": 25028.96,
-      "chg": 1.14
+      "value": 25187.15,
+      "chg": 0.63
     },
     {
       "name": "Nikkei",
-      "value": 60615.39,
-      "chg": 0.7
+      "value": 60245.04,
+      "chg": -0.61
     },
     {
       "name": "Crude (WTI)",
-      "value": 80.88,
-      "chg": -0.5
+      "value": 80.93,
+      "chg": -0.44
     },
     {
       "name": "USD/INR",
       "value": 92.93,
-      "chg": 0.19
+      "chg": 0.09
     }
   ],
-  "warnings": [
-    "Global markets are strong. Short picks need a higher score today."
-  ],
+  "warnings": [],
   "demo": false,
   "market_news": [
-    "Why is market falling today? Sensex tumbles over 750 pts, Nifty below 25,300. 5 factors weighing on D-St a - The Economic Times",
-    "24 December, 2026 Stock Market Updates: Sensex in green, Nifty near 25,500 amid positive global cues - India TV News",
-    "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 24 - NDTV Profit",
-    "5 reasons why the market is falling today: Sensex plunges 800 points, tech bleeds - The Financial Express"
+    "Stock Market Highlights, Sensex Today: Sensex Closes 800 Points Lower, Tech Shares Decline - NDTV",
+    "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "Markets fall in early trade after 3-day rally; Sensex tumbles 460 points - DD News",
+    "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - Business Standard"
   ],
   "buys": [
     {
       "symbol": "GRASIM",
-      "price": 3123.89990234375,
+      "price": 3123.39990234375,
       "atr": 69.75946999462381,
-      "chg": 0.6735385866500243,
-      "rsi": 51.621183469322936,
-      "vol_ratio": 1.156442039525312,
+      "chg": 0.6574251480422122,
+      "rsi": 51.57266132695769,
+      "vol_ratio": 1.18630423261252,
       "buy": 5,
       "sell": 0,
       "why_buy": [
@@ -71,11 +69,11 @@
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 3123.9,
-      "stop": 3054.14,
-      "target": 3228.54,
+      "entry": 3123.4,
+      "stop": 3053.64,
+      "target": 3228.04,
       "qty": 10,
-      "invest": 31239,
+      "invest": 31234,
       "max_loss": 698,
       "profit": 1046,
       "side": "BUY",
@@ -87,47 +85,47 @@
         "Closed near the day's high"
       ],
       "headlines": [
+        "GRASIM INDUSTRIES LTD. - (RIGHTS ENTITLEMENTS (RES Share Price - Equitymaster",
         "GRASIM Share Price Today - Grasim Industries on NSE/BSE - scanx.trade",
-        "Grasim Industries Ltd. Market Cap \u2013 NSE:GRASIM - TradingView",
-        "Grasim Industries NSE:GRASIM Lost Share Certificate Notice Dec 2026 - Kalkine India"
+        "Grasim Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
       ],
       "news_flag": false
     },
     {
       "symbol": "INDUSINDBK",
-      "price": 1010.9000244140625,
+      "price": 1015.2000122070312,
       "atr": 29.15985360616782,
-      "chg": 1.7667538389753323,
-      "rsi": 62.167203834272215,
-      "vol_ratio": 1.481112740814151,
+      "chg": 2.1996312637150073,
+      "rsi": 62.93231297380504,
+      "vol_ratio": 1.5245547173279703,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 62: strong but not overheated",
+        "RSI 63: strong but not overheated",
         "Volume 1.5x average on a green day",
-        "Up 1.8% yesterday"
+        "Up 2.2% yesterday"
       ],
       "why_sell": [],
-      "entry": 1010.9,
-      "stop": 981.74,
-      "target": 1054.64,
+      "entry": 1015.2,
+      "stop": 986.04,
+      "target": 1058.94,
       "qty": 32,
-      "invest": 32349,
+      "invest": 32486,
       "max_loss": 933,
       "profit": 1400,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 62: strong but not overheated",
+        "RSI 63: strong but not overheated",
         "Volume 1.5x average on a green day",
-        "Up 1.8% yesterday"
+        "Up 2.2% yesterday"
       ],
       "headlines": [
         "IndusInd Bank Ltd. Market Cap \u2013 NSE:INDUSINDBK - TradingView",
-        "IndusInd Bank INDUSINDBK: Priyanka Sinha Director Vote Result - Kalkine India",
-        "INDUSINDBK Futures \u2013 Live Price Quote, Chart, OI & Performance - Kotak Neo"
+        "IndusInd Bank INDUSINDBK Investor Presentation December 2026 - Kalkine India",
+        "INDUSINDBK Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
       ],
       "news_flag": true
     }
@@ -135,63 +133,63 @@
   "sells": [
     {
       "symbol": "TATASTEEL",
-      "price": 157.99000549316406,
+      "price": 158.41000366210938,
       "atr": 3.3331028892971206,
-      "chg": -0.8347990019534124,
-      "rsi": 34.912601912647915,
-      "vol_ratio": 0.5358669842858211,
+      "chg": -0.5711797767228965,
+      "rsi": 35.531249779362454,
+      "vol_ratio": 0.5604574249393726,
       "buy": 0,
       "sell": 5,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 35: weak momentum",
-        "Down 0.8% yesterday",
+        "RSI 36: weak momentum",
+        "Down 0.6% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 157.99,
-      "stop": 161.32,
-      "target": 152.99,
+      "entry": 158.41,
+      "stop": 161.74,
+      "target": 153.41,
       "qty": 210,
-      "invest": 33178,
+      "invest": 33266,
       "max_loss": 700,
       "profit": 1050,
       "side": "SELL",
       "score": 5,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
-        "RSI 35: weak momentum",
-        "Down 0.8% yesterday",
+        "RSI 36: weak momentum",
+        "Down 0.6% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
         "APL Apollo Tubes Share Price Jumps 6% After Tata Steel Scraps Proposed \u20b928,000 Crore Asset Sale - Kotak Neo",
-        "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard",
-        "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels - Livemint"
+        "Why Tata Steel Shares Crashed 8% After APL Apollo Deal - Equitypandit",
+        "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard"
       ],
       "news_flag": false
     },
     {
       "symbol": "BPCL",
-      "price": 292.04998779296875,
+      "price": 291.79998779296875,
       "atr": 6.741336972106835,
-      "chg": -0.5109862246214458,
-      "rsi": 41.77549295233255,
-      "vol_ratio": 0.6479884380797053,
+      "chg": -0.5961505953916868,
+      "rsi": 41.53737166922201,
+      "vol_ratio": 0.6655348693145478,
       "buy": 0,
       "sell": 5,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
         "RSI 42: weak momentum",
-        "Down 0.5% yesterday",
+        "Down 0.6% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 292.05,
-      "stop": 298.79,
-      "target": 281.94,
+      "entry": 291.8,
+      "stop": 298.54,
+      "target": 281.69,
       "qty": 114,
-      "invest": 33294,
+      "invest": 33265,
       "max_loss": 769,
       "profit": 1153,
       "side": "SELL",
@@ -199,13 +197,49 @@
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
         "RSI 42: weak momentum",
-        "Down 0.5% yesterday",
+        "Down 0.6% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
+        "BPCL Share Price - Upstox",
         "BPCL Share Price Today - Bharat Petroleum on NSE/BSE - scanx.trade",
-        "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard",
-        "BPCL Share Price Extends Losses as Company Confirms Saudi Aramco Talks for Andhra Pradesh Refinery - Kotak Neo"
+        "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "ONGC",
+      "price": 216.5399932861328,
+      "atr": 3.1158274428893877,
+      "chg": -0.6195814894200069,
+      "rsi": 41.23878206724239,
+      "vol_ratio": 0.5905586792241586,
+      "buy": 0,
+      "sell": 4,
+      "why_buy": [],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 41: weak momentum",
+        "Down 0.6% yesterday"
+      ],
+      "entry": 216.54,
+      "stop": 219.66,
+      "target": 211.87,
+      "qty": 153,
+      "invest": 33131,
+      "max_loss": 477,
+      "profit": 715,
+      "side": "SELL",
+      "score": 4,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 41: weak momentum",
+        "Down 0.6% yesterday"
+      ],
+      "headlines": [
+        "ONGC Share Price - Upstox",
+        "Jindal Drilling Share Price Surges Up to 16% After Securing Two Offshore Drilling Contracts From ONGC - Kotak Neo",
+        "ONGC Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
       ],
       "news_flag": false
     }
