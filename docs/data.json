@@ -1,22 +1,22 @@
 {
-  "date": "Friday, 25 December 2026",
-  "updated": "15:30 IST",
+  "date": "Monday, 28 December 2026",
+  "updated": "16:29 IST",
   "mood": "mixed",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25280.4,
-      "chg": -0.96
+      "value": 25390.65,
+      "chg": 0.44
     },
     {
       "name": "Sensex",
-      "value": 82179.2,
-      "chg": -0.95
+      "value": 82479.22,
+      "chg": 0.37
     },
     {
       "name": "India VIX",
-      "value": 12.66,
-      "chg": -3.14
+      "value": 12.94,
+      "chg": 2.25
     },
     {
       "name": "S&P 500",
@@ -30,216 +30,175 @@
     },
     {
       "name": "Nikkei",
-      "value": 60245.04,
-      "chg": -0.61
+      "value": 59947.27,
+      "chg": -0.49
     },
     {
       "name": "Crude (WTI)",
-      "value": 80.93,
-      "chg": -0.44
+      "value": 81.28,
+      "chg": 0.43
     },
     {
       "name": "USD/INR",
-      "value": 92.93,
-      "chg": 0.09
+      "value": 93.5,
+      "chg": 0.7
     }
   ],
   "warnings": [],
   "demo": false,
-  "market_news": [
-    "Stock Market Highlights, Sensex Today: Sensex Closes 800 Points Lower, Tech Shares Decline - NDTV",
-    "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-    "Markets fall in early trade after 3-day rally; Sensex tumbles 460 points - DD News",
-    "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - Business Standard"
-  ],
+  "market_news": [],
   "buys": [
     {
-      "symbol": "GRASIM",
-      "price": 3123.39990234375,
-      "atr": 69.75946999462381,
-      "chg": 0.6574251480422122,
-      "rsi": 51.57266132695769,
-      "vol_ratio": 1.18630423261252,
+      "symbol": "BAJFINANCE",
+      "price": 1089.699951171875,
+      "atr": 27.90084426588469,
+      "chg": 1.3674373183139465,
+      "rsi": 53.12385552428184,
+      "vol_ratio": 0.4033117447253574,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 52: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 53: strong but not overheated",
+        "Up 1.4% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 3123.4,
-      "stop": 3053.64,
-      "target": 3228.04,
-      "qty": 10,
-      "invest": 31234,
-      "max_loss": 698,
-      "profit": 1046,
+      "entry": 1089.7,
+      "stop": 1061.8,
+      "target": 1131.55,
+      "qty": 30,
+      "invest": 32691,
+      "max_loss": 837,
+      "profit": 1256,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 52: strong but not overheated",
-        "Up 0.7% yesterday",
+        "RSI 53: strong but not overheated",
+        "Up 1.4% yesterday",
         "Closed near the day's high"
       ],
       "headlines": [
-        "GRASIM INDUSTRIES LTD. - (RIGHTS ENTITLEMENTS (RES Share Price - Equitymaster",
-        "GRASIM Share Price Today - Grasim Industries on NSE/BSE - scanx.trade",
-        "Grasim Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+        "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart - Upstox",
+        "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "Bajaj Finance Limited Market Cap \u2013 NSE:BAJFINANCE - TradingView"
       ],
       "news_flag": false
     },
     {
-      "symbol": "INDUSINDBK",
-      "price": 1015.2000122070312,
-      "atr": 29.15985360616782,
-      "chg": 2.1996312637150073,
-      "rsi": 62.93231297380504,
-      "vol_ratio": 1.5245547173279703,
+      "symbol": "POWERGRID",
+      "price": 269.70001220703125,
+      "atr": 5.545742716842343,
+      "chg": 0.709493838936015,
+      "rsi": 56.23760563896844,
+      "vol_ratio": 0.4491991251861594,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 63: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 2.2% yesterday"
+        "RSI 56: strong but not overheated",
+        "Up 0.7% yesterday",
+        "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1015.2,
-      "stop": 986.04,
-      "target": 1058.94,
-      "qty": 32,
-      "invest": 32486,
-      "max_loss": 933,
-      "profit": 1400,
+      "entry": 269.7,
+      "stop": 264.15,
+      "target": 278.02,
+      "qty": 123,
+      "invest": 33173,
+      "max_loss": 682,
+      "profit": 1023,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 63: strong but not overheated",
-        "Volume 1.5x average on a green day",
-        "Up 2.2% yesterday"
+        "RSI 56: strong but not overheated",
+        "Up 0.7% yesterday",
+        "Closed near the day's high"
       ],
       "headlines": [
-        "IndusInd Bank Ltd. Market Cap \u2013 NSE:INDUSINDBK - TradingView",
-        "IndusInd Bank INDUSINDBK Investor Presentation December 2026 - Kalkine India",
-        "INDUSINDBK Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "Power Grid Corporation of India Ltd. Share Price Live Today - CNBC TV18",
+        "POWERGRID INVIT Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+        "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
       ],
-      "news_flag": true
+      "news_flag": false
+    },
+    {
+      "symbol": "EICHERMOT",
+      "price": 8439.5,
+      "atr": 162.94934983051752,
+      "chg": 1.2537492501499603,
+      "rsi": 64.27875616363812,
+      "vol_ratio": 0.5685845658977501,
+      "buy": 5,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 64: strong but not overheated",
+        "Up 1.3% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 8439.5,
+      "stop": 8276.55,
+      "target": 8683.92,
+      "qty": 3,
+      "invest": 25318,
+      "max_loss": 489,
+      "profit": 733,
+      "side": "BUY",
+      "score": 5,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 64: strong but not overheated",
+        "Up 1.3% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart - Upstox",
+        "EICHERMOT Share Price Today - Eicher Motors on NSE/BSE - scanx.trade",
+        "Eicher Motors Ltd. Share Price Today - Eicher Motors Ltd. Stock Price Live NSE/BSE - CNBC TV18"
+      ],
+      "news_flag": false
     }
   ],
   "sells": [
     {
-      "symbol": "TATASTEEL",
-      "price": 158.41000366210938,
-      "atr": 3.3331028892971206,
-      "chg": -0.5711797767228965,
-      "rsi": 35.531249779362454,
-      "vol_ratio": 0.5604574249393726,
+      "symbol": "SHRIRAMFIN",
+      "price": 862.0,
+      "atr": 24.26676814027315,
+      "chg": -1.1807850438045997,
+      "rsi": 35.98862548885727,
+      "vol_ratio": 0.4635494154547718,
       "buy": 0,
       "sell": 5,
       "why_buy": [],
       "why_sell": [
         "Downtrend: price below 20 and 50 day averages",
         "RSI 36: weak momentum",
-        "Down 0.6% yesterday",
+        "Down 1.2% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 158.41,
-      "stop": 161.74,
-      "target": 153.41,
-      "qty": 210,
-      "invest": 33266,
-      "max_loss": 700,
-      "profit": 1050,
+      "entry": 862.0,
+      "stop": 886.27,
+      "target": 825.6,
+      "qty": 38,
+      "invest": 32756,
+      "max_loss": 922,
+      "profit": 1383,
       "side": "SELL",
       "score": 5,
       "reasons": [
         "Downtrend: price below 20 and 50 day averages",
         "RSI 36: weak momentum",
-        "Down 0.6% yesterday",
+        "Down 1.2% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
-        "APL Apollo Tubes Share Price Jumps 6% After Tata Steel Scraps Proposed \u20b928,000 Crore Asset Sale - Kotak Neo",
-        "Why Tata Steel Shares Crashed 8% After APL Apollo Deal - Equitypandit",
-        "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "BPCL",
-      "price": 291.79998779296875,
-      "atr": 6.741336972106835,
-      "chg": -0.5961505953916868,
-      "rsi": 41.53737166922201,
-      "vol_ratio": 0.6655348693145478,
-      "buy": 0,
-      "sell": 5,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 42: weak momentum",
-        "Down 0.6% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 291.8,
-      "stop": 298.54,
-      "target": 281.69,
-      "qty": 114,
-      "invest": 33265,
-      "max_loss": 769,
-      "profit": 1153,
-      "side": "SELL",
-      "score": 5,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 42: weak momentum",
-        "Down 0.6% yesterday",
-        "Closed near the day's low"
-      ],
-      "headlines": [
-        "BPCL Share Price - Upstox",
-        "BPCL Share Price Today - Bharat Petroleum on NSE/BSE - scanx.trade",
-        "BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for PSU firm? - Business Standard"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "ONGC",
-      "price": 216.5399932861328,
-      "atr": 3.1158274428893877,
-      "chg": -0.6195814894200069,
-      "rsi": 41.23878206724239,
-      "vol_ratio": 0.5905586792241586,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 41: weak momentum",
-        "Down 0.6% yesterday"
-      ],
-      "entry": 216.54,
-      "stop": 219.66,
-      "target": 211.87,
-      "qty": 153,
-      "invest": 33131,
-      "max_loss": 477,
-      "profit": 715,
-      "side": "SELL",
-      "score": 4,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 41: weak momentum",
-        "Down 0.6% yesterday"
-      ],
-      "headlines": [
-        "ONGC Share Price - Upstox",
-        "Jindal Drilling Share Price Surges Up to 16% After Securing Two Offshore Drilling Contracts From ONGC - Kotak Neo",
-        "ONGC Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+        "SHRIRAMFIN Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
+        "Shriram Finance Limited Market Cap \u2013 NSE:SHRIRAMFIN - TradingView",
+        "Shriram Finance Ltd (SHRIRAMFIN) Financials: Income Statement, Balance Sheet and Cash Flow - TechGraph"
       ],
       "news_flag": false
     }
