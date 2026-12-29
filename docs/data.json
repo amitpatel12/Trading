@@ -1,82 +1,123 @@
 {
-  "date": "Monday, 28 December 2026",
-  "updated": "16:29 IST",
+  "date": "Tuesday, 29 December 2026",
+  "updated": "16:06 IST",
   "mood": "mixed",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25390.65,
-      "chg": 0.44
+      "value": 25274.85,
+      "chg": -0.46
     },
     {
       "name": "Sensex",
-      "value": 82479.22,
-      "chg": 0.37
+      "value": 82181.98,
+      "chg": -0.41
     },
     {
       "name": "India VIX",
-      "value": 12.94,
-      "chg": 2.25
+      "value": 13.1,
+      "chg": 1.14
     },
     {
       "name": "S&P 500",
-      "value": 7430.93,
-      "chg": 0.71
+      "value": 7418.97,
+      "chg": -0.16
     },
     {
       "name": "Nasdaq",
-      "value": 25187.15,
-      "chg": 0.63
+      "value": 25090.63,
+      "chg": -0.38
     },
     {
       "name": "Nikkei",
-      "value": 59947.27,
-      "chg": -0.49
+      "value": 60755.81,
+      "chg": 1.35
     },
     {
       "name": "Crude (WTI)",
-      "value": 81.28,
-      "chg": 0.43
+      "value": 80.91,
+      "chg": 1.28
     },
     {
       "name": "USD/INR",
-      "value": 93.5,
-      "chg": 0.7
+      "value": 93.57,
+      "chg": 0.79
     }
   ],
   "warnings": [],
   "demo": false,
-  "market_news": [],
+  "market_news": [
+    "Stock Market Today Live, December 29: Sensex falls 0.75%, Nifty slips 0.61% as crude prices weigh on sentiment in afternoon trade - BusinessLine",
+    "Stock Market Close: Sensex ends 340 pts higher, Nifty at 25,391; bank & realty shares outshine - Business Standard",
+    "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+    "Market Midday, 29 December 2026: BSE Sensex and Nifty 50 Trade in the Red on Rising Geopolitical Worries - Kotak Neo"
+  ],
   "buys": [
     {
-      "symbol": "BAJFINANCE",
-      "price": 1089.699951171875,
-      "atr": 27.90084426588469,
-      "chg": 1.3674373183139465,
-      "rsi": 53.12385552428184,
-      "vol_ratio": 0.4033117447253574,
+      "symbol": "TRENT",
+      "price": 3264.0,
+      "atr": 82.34623764256914,
+      "chg": 1.6505761445032796,
+      "rsi": 55.359347154701396,
+      "vol_ratio": 0.607962435757337,
       "buy": 5,
       "sell": 0,
       "why_buy": [
         "Uptrend: price above 20 and 50 day averages",
-        "RSI 53: strong but not overheated",
-        "Up 1.4% yesterday",
+        "RSI 55: strong but not overheated",
+        "Up 1.7% yesterday",
         "Closed near the day's high"
       ],
       "why_sell": [],
-      "entry": 1089.7,
-      "stop": 1061.8,
-      "target": 1131.55,
-      "qty": 30,
-      "invest": 32691,
-      "max_loss": 837,
-      "profit": 1256,
+      "entry": 3264.0,
+      "stop": 3181.65,
+      "target": 3387.52,
+      "qty": 10,
+      "invest": 32640,
+      "max_loss": 823,
+      "profit": 1235,
       "side": "BUY",
       "score": 5,
       "reasons": [
         "Uptrend: price above 20 and 50 day averages",
+        "RSI 55: strong but not overheated",
+        "Up 1.7% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock? - Kotak Neo",
+        "Trent Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "Trent shares jump over 6% on strong Q2 nos; brokerages stay bullish - Business Standard"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "price": 1090.300048828125,
+      "atr": 26.893635872450965,
+      "chg": 0.05506999019360137,
+      "rsi": 53.26680722445175,
+      "vol_ratio": 0.5214381299290453,
+      "buy": 4,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
         "RSI 53: strong but not overheated",
-        "Up 1.4% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 1090.3,
+      "stop": 1063.41,
+      "target": 1130.64,
+      "qty": 30,
+      "invest": 32709,
+      "max_loss": 807,
+      "profit": 1210,
+      "side": "BUY",
+      "score": 4,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 53: strong but not overheated",
         "Closed near the day's high"
       ],
       "headlines": [
@@ -85,120 +126,118 @@
         "Bajaj Finance Limited Market Cap \u2013 NSE:BAJFINANCE - TradingView"
       ],
       "news_flag": false
-    },
-    {
-      "symbol": "POWERGRID",
-      "price": 269.70001220703125,
-      "atr": 5.545742716842343,
-      "chg": 0.709493838936015,
-      "rsi": 56.23760563896844,
-      "vol_ratio": 0.4491991251861594,
-      "buy": 5,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Up 0.7% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 269.7,
-      "stop": 264.15,
-      "target": 278.02,
-      "qty": 123,
-      "invest": 33173,
-      "max_loss": 682,
-      "profit": 1023,
-      "side": "BUY",
-      "score": 5,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 56: strong but not overheated",
-        "Up 0.7% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Power Grid Corporation of India Ltd. Share Price Live Today - CNBC TV18",
-        "POWERGRID INVIT Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
-        "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "EICHERMOT",
-      "price": 8439.5,
-      "atr": 162.94934983051752,
-      "chg": 1.2537492501499603,
-      "rsi": 64.27875616363812,
-      "vol_ratio": 0.5685845658977501,
-      "buy": 5,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 64: strong but not overheated",
-        "Up 1.3% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 8439.5,
-      "stop": 8276.55,
-      "target": 8683.92,
-      "qty": 3,
-      "invest": 25318,
-      "max_loss": 489,
-      "profit": 733,
-      "side": "BUY",
-      "score": 5,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 64: strong but not overheated",
-        "Up 1.3% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart - Upstox",
-        "EICHERMOT Share Price Today - Eicher Motors on NSE/BSE - scanx.trade",
-        "Eicher Motors Ltd. Share Price Today - Eicher Motors Ltd. Stock Price Live NSE/BSE - CNBC TV18"
-      ],
-      "news_flag": false
     }
   ],
   "sells": [
     {
-      "symbol": "SHRIRAMFIN",
-      "price": 862.0,
-      "atr": 24.26676814027315,
-      "chg": -1.1807850438045997,
-      "rsi": 35.98862548885727,
-      "vol_ratio": 0.4635494154547718,
+      "symbol": "MARUTI",
+      "price": 12963.0,
+      "atr": 288.658824138891,
+      "chg": -1.4220532319391688,
+      "rsi": 38.596464147565726,
+      "vol_ratio": 1.2207613672105826,
       "buy": 0,
-      "sell": 5,
+      "sell": 4,
       "why_buy": [],
       "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 36: weak momentum",
-        "Down 1.2% yesterday",
+        "RSI 39: weak momentum",
+        "Volume 1.2x average on a red day",
+        "Down 1.4% yesterday",
         "Closed near the day's low"
       ],
-      "entry": 862.0,
-      "stop": 886.27,
-      "target": 825.6,
-      "qty": 38,
-      "invest": 32756,
-      "max_loss": 922,
-      "profit": 1383,
+      "entry": 12963.0,
+      "stop": 13251.66,
+      "target": 12530.01,
+      "qty": 2,
+      "invest": 25926,
+      "max_loss": 577,
+      "profit": 866,
       "side": "SELL",
-      "score": 5,
+      "score": 4,
       "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 36: weak momentum",
-        "Down 1.2% yesterday",
+        "RSI 39: weak momentum",
+        "Volume 1.2x average on a red day",
+        "Down 1.4% yesterday",
         "Closed near the day's low"
       ],
       "headlines": [
-        "SHRIRAMFIN Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-        "Shriram Finance Limited Market Cap \u2013 NSE:SHRIRAMFIN - TradingView",
-        "Shriram Finance Ltd (SHRIRAMFIN) Financials: Income Statement, Balance Sheet and Cash Flow - TechGraph"
+        "Jay Bharat Maruti Share Price - Live NSE: JAYBARMARU Stock Price & Chart - Upstox",
+        "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte - The Economic Times",
+        "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box - Business Standard"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "COALINDIA",
+      "price": 382.20001220703125,
+      "atr": 5.777614709538347,
+      "chg": -0.6627648584714096,
+      "rsi": 41.825139823872746,
+      "vol_ratio": 0.9641485470129986,
+      "buy": 0,
+      "sell": 4,
+      "why_buy": [],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 42: weak momentum",
+        "Down 0.7% yesterday"
+      ],
+      "entry": 382.2,
+      "stop": 387.98,
+      "target": 373.53,
+      "qty": 87,
+      "invest": 33251,
+      "max_loss": 503,
+      "profit": 754,
+      "side": "SELL",
+      "score": 4,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 42: weak momentum",
+        "Down 0.7% yesterday"
+      ],
+      "headlines": [
+        "Coal India falls 3% post Q2 results but brokerages upbeat on PSU stock - Business Standard",
+        "Coal India Shares Slip After Q2 Earnings; EBITDA Climbs 28% To \u20b911,447 Crore, Margin Expands - Kotak Neo",
+        "Stocks to watch, Nov 27: Coal India, Omnitech Engg, Urban Company, NSE, Ashiana Housing, Exide Industries - Upstox"
+      ],
+      "news_flag": true
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "price": 1813.9000244140625,
+      "atr": 37.52270690235489,
+      "chg": -0.6082178403253424,
+      "rsi": 45.348597262496305,
+      "vol_ratio": 1.4399634476308782,
+      "buy": 0,
+      "sell": 4,
+      "why_buy": [],
+      "why_sell": [
+        "RSI 45: weak momentum",
+        "Volume 1.4x average on a red day",
+        "Down 0.6% yesterday",
+        "Closed near the day's low"
+      ],
+      "entry": 1813.9,
+      "stop": 1851.42,
+      "target": 1757.62,
+      "qty": 18,
+      "invest": 32650,
+      "max_loss": 675,
+      "profit": 1013,
+      "side": "SELL",
+      "score": 4,
+      "reasons": [
+        "RSI 45: weak momentum",
+        "Volume 1.4x average on a red day",
+        "Down 0.6% yesterday",
+        "Closed near the day's low"
+      ],
+      "headlines": [
+        "Bajaj Finserv Ltd. Share Price Today - Bajaj Finserv Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+        "Bajaj Finserv Limited Market Cap \u2013 NSE:BAJAJFINSV - TradingView",
+        "Bajaj Finserv (NSEI:BAJAJFINSV) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
       "news_flag": false
     }
