@@ -1,32 +1,32 @@
 {
-  "date": "Wednesday, 30 December 2026",
-  "updated": "15:56 IST",
-  "mood": "mixed",
+  "date": "Thursday, 31 December 2026",
+  "updated": "15:54 IST",
+  "mood": "negative",
   "cues": [
     {
       "name": "Nifty 50",
-      "value": 25078.65,
-      "chg": -0.78
+      "value": 25309.9,
+      "chg": 0.92
     },
     {
       "name": "Sensex",
-      "value": 81546.42,
-      "chg": -0.77
+      "value": 82249.19,
+      "chg": 0.86
     },
     {
       "name": "India VIX",
       "value": 13.39,
-      "chg": 2.19
+      "chg": -0.02
     },
     {
       "name": "S&P 500",
-      "value": 7393.4,
-      "chg": -0.34
+      "value": 7331.44,
+      "chg": -0.84
     },
     {
       "name": "Nasdaq",
-      "value": 24936.33,
-      "chg": -0.61
+      "value": 24729.82,
+      "chg": -0.83
     },
     {
       "name": "Nikkei",
@@ -35,214 +35,58 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": 77.21,
-      "chg": -2.18
+      "value": 80.55,
+      "chg": 5.49
     },
     {
       "name": "USD/INR",
-      "value": 93.68,
-      "chg": 0.19
+      "value": 93.46,
+      "chg": -0.12
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Global markets are weak. Buy picks need a higher score today."
+  ],
   "demo": false,
   "market_news": [
-    "Sensex crashes 1,300 pts from day\u2019s high, Nifty below 25,100: 3 key reasons behind market decline - Moneycontrol.com",
-    "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-    "Sensex, Nifty Today: GIFT Nifty Up 66 Points, Can Cheaper Crude and Foreign Buying Help Markets Bounce Back? - NiftyTrader",
-    "Market Open Report Today: Sensex, Nifty Surge After Positive Start As Asia, Oil Lift Sentiment - HDFC Sky"
+    "Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea - CNBC TV18",
+    "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
+    "Stock Market Highlights, Sensex Today: Sensex Close 600 Points Higher On Year's Final Trading Day - NDTV",
+    "Closing Bell: D-Street ends 2026 on a high; Sensex jumps 703 points, Nifty settles above 25,300 - Moneycontrol.com"
   ],
   "buys": [
     {
-      "symbol": "BAJFINANCE",
-      "price": 1115.4000244140625,
-      "atr": 27.645520980626753,
-      "chg": 2.3021163406270917,
-      "rsi": 58.90609902720519,
-      "vol_ratio": 2.1723845415015406,
-      "buy": 6,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 59: strong but not overheated",
-        "Volume 2.2x average on a green day",
-        "Up 2.3% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 1115.4,
-      "stop": 1087.75,
-      "target": 1156.87,
-      "qty": 29,
-      "invest": 32347,
-      "max_loss": 802,
-      "profit": 1203,
-      "side": "BUY",
-      "score": 6,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 59: strong but not overheated",
-        "Volume 2.2x average on a green day",
-        "Up 2.3% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart - Upstox",
-        "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "Bajaj Finance Limited Market Cap \u2013 NSE:BAJFINANCE - TradingView"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "POWERGRID",
-      "price": 273.70001220703125,
-      "atr": 5.680796497707301,
-      "chg": 2.6246717958775756,
-      "rsi": 59.88943834889574,
-      "vol_ratio": 1.5852128189753203,
-      "buy": 6,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 60: strong but not overheated",
-        "Volume 1.6x average on a green day",
-        "Up 2.6% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 273.7,
-      "stop": 268.02,
-      "target": 282.22,
-      "qty": 121,
-      "invest": 33118,
-      "max_loss": 687,
-      "profit": 1031,
-      "side": "BUY",
-      "score": 6,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 60: strong but not overheated",
-        "Volume 1.6x average on a green day",
-        "Up 2.6% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Power Grid Corporation of India Ltd. Share Price Live Today - CNBC TV18",
-        "Power Grid Corp shares jump over 2% as board greenlights \u20b9374 crore investment plan for Northern Region upgradation - Upstox",
-        "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-      ],
-      "news_flag": false
-    },
-    {
-      "symbol": "GRASIM",
-      "price": 3176.0,
-      "atr": 69.94789759383826,
-      "chg": 2.141895534442173,
-      "rsi": 56.80117805290275,
-      "vol_ratio": 2.3073105438492525,
-      "buy": 6,
-      "sell": 0,
-      "why_buy": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 57: strong but not overheated",
-        "Volume 2.3x average on a green day",
-        "Up 2.1% yesterday",
-        "Closed near the day's high"
-      ],
-      "why_sell": [],
-      "entry": 3176.0,
-      "stop": 3106.05,
-      "target": 3280.92,
-      "qty": 10,
-      "invest": 31760,
-      "max_loss": 699,
-      "profit": 1049,
-      "side": "BUY",
-      "score": 6,
-      "reasons": [
-        "Uptrend: price above 20 and 50 day averages",
-        "RSI 57: strong but not overheated",
-        "Volume 2.3x average on a green day",
-        "Up 2.1% yesterday",
-        "Closed near the day's high"
-      ],
-      "headlines": [
-        "Grasim Industries Ltd. Market Cap \u2013 NSE:GRASIM - TradingView",
-        "Grasim Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-        "Stocks to Watch for December 1: Grasim Industries, Bharat Petroleum, Tata Group Companies and more - CNBC TV18"
-      ],
-      "news_flag": false
-    }
-  ],
-  "sells": [
-    {
-      "symbol": "HEROMOTOCO",
-      "price": 5208.0,
-      "atr": 132.81554209754287,
-      "chg": -1.0074130393461278,
-      "rsi": 42.208276240983885,
-      "vol_ratio": 0.6808408189343953,
-      "buy": 0,
-      "sell": 5,
-      "why_buy": [],
-      "why_sell": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 42: weak momentum",
-        "Down 1.0% yesterday",
-        "Closed near the day's low"
-      ],
-      "entry": 5208.0,
-      "stop": 5340.82,
-      "target": 5008.78,
-      "qty": 6,
-      "invest": 31248,
-      "max_loss": 797,
-      "profit": 1195,
-      "side": "SELL",
-      "score": 5,
-      "reasons": [
-        "Downtrend: price below 20 and 50 day averages",
-        "RSI 42: weak momentum",
-        "Down 1.0% yesterday",
-        "Closed near the day's low"
-      ],
-      "headlines": [
-        "Hero MotoCorp Ltd (HEROMOTOCO) Share Price Today, Live Chart and News - TechGraph",
-        "HEROMOTOCO Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
-        "Hero MotoCorp (NSE:HEROMOTOCO) Could Be A Buy For Its Upcoming Dividend - Simply Wall St"
-      ],
-      "news_flag": false
-    },
-    {
       "symbol": "KOTAKBANK",
-      "price": 506.29998779296875,
-      "atr": 11.095861302240465,
-      "chg": -1.8798473269440397,
-      "rsi": 48.01758648905923,
-      "vol_ratio": 1.7767398335143243,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "RSI 48: weak momentum",
-        "Volume 1.8x average on a red day",
-        "Down 1.9% yesterday",
-        "Closed near the day's low"
+      "price": 521.7000122070312,
+      "atr": 11.403301524513468,
+      "chg": 3.041679791696872,
+      "rsi": 58.158757659965396,
+      "vol_ratio": 1.2012192206834138,
+      "buy": 6,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 58: strong but not overheated",
+        "Volume 1.2x average on a green day",
+        "Up 3.0% yesterday",
+        "Closed near the day's high"
       ],
-      "entry": 506.3,
-      "stop": 517.4,
-      "target": 489.66,
-      "qty": 65,
-      "invest": 32909,
-      "max_loss": 721,
-      "profit": 1082,
-      "side": "SELL",
-      "score": 4,
+      "why_sell": [],
+      "entry": 521.7,
+      "stop": 510.3,
+      "target": 538.8,
+      "qty": 63,
+      "invest": 32867,
+      "max_loss": 718,
+      "profit": 1078,
+      "side": "BUY",
+      "score": 6,
       "reasons": [
-        "RSI 48: weak momentum",
-        "Volume 1.8x average on a red day",
-        "Down 1.9% yesterday",
-        "Closed near the day's low"
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 58: strong but not overheated",
+        "Volume 1.2x average on a green day",
+        "Up 3.0% yesterday",
+        "Closed near the day's high"
       ],
       "headlines": [
         "Kotak Mahindra Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
@@ -252,40 +96,156 @@
       "news_flag": true
     },
     {
-      "symbol": "NTPC",
-      "price": 312.29998779296875,
-      "atr": 6.653525561112566,
-      "chg": -1.482653693069791,
-      "rsi": 42.064848024942364,
-      "vol_ratio": 1.7610017311697788,
-      "buy": 0,
-      "sell": 4,
-      "why_buy": [],
-      "why_sell": [
-        "RSI 42: weak momentum",
-        "Volume 1.8x average on a red day",
-        "Down 1.5% yesterday",
-        "Closed near the day's low"
+      "symbol": "M&M",
+      "price": 3480.300048828125,
+      "atr": 80.53198119879156,
+      "chg": 2.274534917441029,
+      "rsi": 56.2839461821694,
+      "vol_ratio": 1.004232899761315,
+      "buy": 5,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 56: strong but not overheated",
+        "Up 2.3% yesterday",
+        "Closed near the day's high"
       ],
-      "entry": 312.3,
-      "stop": 318.95,
-      "target": 302.32,
-      "qty": 106,
-      "invest": 33104,
-      "max_loss": 705,
-      "profit": 1058,
+      "why_sell": [],
+      "entry": 3480.3,
+      "stop": 3399.77,
+      "target": 3601.1,
+      "qty": 9,
+      "invest": 31323,
+      "max_loss": 725,
+      "profit": 1087,
+      "side": "BUY",
+      "score": 5,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 56: strong but not overheated",
+        "Up 2.3% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "M&M jumps 5% even as firm cuts tractor outlook; what's behind the rise? - Business Standard",
+        "M&M share price in focus after better sales data; board to meet on Nov 5 - Moneycontrol.com",
+        "M&M Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "EICHERMOT",
+      "price": 8485.5,
+      "atr": 168.80435941946786,
+      "chg": 1.4708520179372186,
+      "rsi": 64.2753319848184,
+      "vol_ratio": 1.1828912206097588,
+      "buy": 5,
+      "sell": 0,
+      "why_buy": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 64: strong but not overheated",
+        "Up 1.5% yesterday",
+        "Closed near the day's high"
+      ],
+      "why_sell": [],
+      "entry": 8485.5,
+      "stop": 8316.7,
+      "target": 8738.71,
+      "qty": 3,
+      "invest": 25456,
+      "max_loss": 506,
+      "profit": 760,
+      "side": "BUY",
+      "score": 5,
+      "reasons": [
+        "Uptrend: price above 20 and 50 day averages",
+        "RSI 64: strong but not overheated",
+        "Up 1.5% yesterday",
+        "Closed near the day's high"
+      ],
+      "headlines": [
+        "EICHERMOT Share Price Today - Eicher Motors on NSE/BSE - scanx.trade",
+        "Eicher Motors Limited Market Cap \u2013 NSE:EICHERMOT - TradingView",
+        "Eicher Motors (NSEI:EICHERMOT) Stock Forecast & Analyst Predictions - Simply Wall St"
+      ],
+      "news_flag": false
+    }
+  ],
+  "sells": [
+    {
+      "symbol": "ONGC",
+      "price": 217.3300018310547,
+      "atr": 3.5426557776127483,
+      "chg": -1.011159731197897,
+      "rsi": 45.21825757675035,
+      "vol_ratio": 0.6891862374755175,
+      "buy": 1,
+      "sell": 4,
+      "why_buy": [
+        "Closed near the day's high"
+      ],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 45: weak momentum",
+        "Down 1.0% yesterday"
+      ],
+      "entry": 217.33,
+      "stop": 220.87,
+      "target": 212.02,
+      "qty": 153,
+      "invest": 33251,
+      "max_loss": 542,
+      "profit": 813,
       "side": "SELL",
       "score": 4,
       "reasons": [
-        "RSI 42: weak momentum",
-        "Volume 1.8x average on a red day",
-        "Down 1.5% yesterday",
-        "Closed near the day's low"
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 45: weak momentum",
+        "Down 1.0% yesterday"
       ],
       "headlines": [
-        "NTPC Limited (NTPC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "NTPC Share Price Recovers From Early Losses as India's Power Demand Rises 11% in FY27 - Kotak Neo",
-        "NTPC Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+        "Oil & Natural Gas Corpn Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "Oil and Natural Gas (NSEI:ONGC) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Jindal Drilling Share Price Surges Up to 16% After Securing Two Offshore Drilling Contracts From ONGC - Kotak Neo"
+      ],
+      "news_flag": false
+    },
+    {
+      "symbol": "WIPRO",
+      "price": 185.25999450683594,
+      "atr": 4.752568227132222,
+      "chg": -1.4259912204725333,
+      "rsi": 43.669683776125524,
+      "vol_ratio": 0.5514807793019929,
+      "buy": 1,
+      "sell": 4,
+      "why_buy": [
+        "Closed near the day's high"
+      ],
+      "why_sell": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 44: weak momentum",
+        "Down 1.4% yesterday"
+      ],
+      "entry": 185.26,
+      "stop": 190.01,
+      "target": 178.13,
+      "qty": 179,
+      "invest": 33162,
+      "max_loss": 851,
+      "profit": 1276,
+      "side": "SELL",
+      "score": 4,
+      "reasons": [
+        "Downtrend: price below 20 and 50 day averages",
+        "RSI 44: weak momentum",
+        "Down 1.4% yesterday"
+      ],
+      "headlines": [
+        "Wipro Share Price - Upstox",
+        "Wipro Shares: Valuation, Balance Sheet and Momentum - Kalkine India",
+        "Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower - Kotak Neo"
       ],
       "news_flag": false
     }
